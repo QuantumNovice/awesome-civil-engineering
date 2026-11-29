@@ -456,7 +456,7 @@
 - [Asta Powerproject](https://eleco.com/products/asta/asta-powerproject/) - Construction planning and scheduling.
 - [ProjectLibre](https://www.projectlibre.com/) - Open-source project scheduling compatible with Microsoft Project.
 - [GanttProject](https://www.ganttproject.biz/) - Free desktop Gantt chart scheduling.
-- [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare.
+- [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded.
 
 ## Cost Estimating & Quantity Takeoff
 
