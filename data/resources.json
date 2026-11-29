@@ -218,7 +218,7 @@
         {
           "name": "HyGeoWorks",
           "url": "https://hygeoworks.com/en/",
-          "description": "Browser-based and Windows desktop hydraulic, stormwater, and geotechnical engineering suite built in Rust/WASM, with 39 free calculators and 69 CC BY 4.0 verification benchmarks against EPA SWMM 5.2.4."
+          "description": "Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 69 CC BY 4.0 verification cases (FHWA, ACADS, and EPA SWMM 5.2.4)."
         }
       ]
     },
