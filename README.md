@@ -80,6 +80,7 @@
 - [HEC-ResSim](https://www.hec.usace.army.mil/software/hec-ressim/) - USACE reservoir operations simulation.
 - [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Open-source pipe network solver for steady and transient hydraulics with pumps, valves, and tanks, usable in the browser or from Python.
 - [Fluid Network Studio](https://www.fluidnetworkstudio.com) - Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, with 31 public verification cases.
+- [HyGeoWorks](https://hygeoworks.com/en/) - Browser-based and Windows desktop hydraulic, stormwater, and geotechnical engineering suite built in Rust/WASM, with 39 free calculators and 69 CC BY 4.0 verification benchmarks against EPA SWMM 5.2.4.
 
 ## Structural Analysis & Design Software
 
