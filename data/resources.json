@@ -1940,6 +1940,11 @@
           "name": "GanttProject",
           "url": "https://www.ganttproject.biz/",
           "description": "Free desktop Gantt chart scheduling."
+        },
+        {
+          "name": "Vynoriq XER Viewer",
+          "url": "https://vynoriq.com/tools/xer-viewer/",
+          "description": "Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare."
         }
       ]
     },
@@ -1975,6 +1980,11 @@
           "name": "RSMeans Data",
           "url": "https://www.rsmeans.com/",
           "description": "Construction cost database for estimating."
+        },
+        {
+          "name": "Vynoriq PlanMark",
+          "url": "https://vynoriq.com/tools/planmark/",
+          "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
         }
       ]
     },
