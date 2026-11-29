@@ -456,6 +456,7 @@
 - [Asta Powerproject](https://eleco.com/products/asta/asta-powerproject/) - Construction planning and scheduling.
 - [ProjectLibre](https://www.projectlibre.com/) - Open-source project scheduling compatible with Microsoft Project.
 - [GanttProject](https://www.ganttproject.biz/) - Free desktop Gantt chart scheduling.
+- [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare.
 
 ## Cost Estimating & Quantity Takeoff
 
@@ -465,6 +466,7 @@
 - [STACK](https://www.stackct.com/) - Cloud takeoff and estimating.
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
+- [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
 
 ## Spreadsheet
 
