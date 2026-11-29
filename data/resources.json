@@ -1944,7 +1944,7 @@
         {
           "name": "Vynoriq XER Viewer",
           "url": "https://vynoriq.com/tools/xer-viewer/",
-          "description": "Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare."
+          "description": "Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded."
         }
       ]
     },
