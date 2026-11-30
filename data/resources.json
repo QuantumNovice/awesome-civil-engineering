@@ -619,11 +619,6 @@
           "name": "RocSlope2",
           "url": "https://www.rocscience.com/software/rocslope2",
           "description": "Planar and wedge stability analysis of rock slopes."
-        },
-        {
-          "name": "JointLIB",
-          "url": "https://jointlib.com/en/geotechnics/solver",
-          "description": "Browser-based geotechnical finite element analysis with staged models and calculation reports."
         }
       ]
     },
@@ -1413,6 +1408,11 @@
           "name": "cv.cm Concrete Calculator",
           "url": "https://cv.cm/en/concrete/",
           "description": "Slab, footing, wall, column, tube and stair volume with waste and bag counts."
+        },
+        {
+          "name": "JointLIB",
+          "url": "https://jointlib.com/en",
+          "description": "Free browser-based Eurocode calculators for steel, concrete, timber and geotechnics, plus a staged geotechnical finite element solver with calculation reports."
         }
       ],
       "sections": [

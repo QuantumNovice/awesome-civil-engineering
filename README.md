@@ -167,7 +167,6 @@
 - [Dips](https://www.rocscience.com/software/dips) - Stereonet analysis of rock discontinuity orientations.
 - [UnWedge](https://www.rocscience.com/software/unwedge) - Stability of wedges around underground excavations.
 - [RocSlope2](https://www.rocscience.com/software/rocslope2) - Planar and wedge stability analysis of rock slopes.
-- [JointLIB](https://jointlib.com/en/geotechnics/solver) - Browser-based geotechnical finite element analysis with staged models and calculation reports.
 
 ## Transportation Engineering
 
@@ -347,6 +346,7 @@
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/) - Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber.
 - [RodX Beam Calculator](https://rodxcalc.com/beam-calculator) - Continuous beam analysis with hinges, reactions, shear, moment and deflection.
+- [JointLIB](https://jointlib.com/en) - Free browser-based Eurocode calculators for steel, concrete, timber and geotechnics, plus a staged geotechnical finite element solver with calculation reports.
 
 ## Drafting
 
