@@ -957,7 +957,7 @@
         {
           "name": "Model MCP",
           "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
-          "description": "Model Context Protocol server for Autodesk Revit 2022-2027 that lets LLM agents read, audit, and edit live models, with one undo step per change."
+          "description": "Model Context Protocol server for Autodesk Revit 2022-2027 that lets LLM agents read, audit, and edit live models, with one undo entry per committed transactional model edit."
         },
         {
           "name": "Awesome IFC Tools",
