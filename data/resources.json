@@ -1343,6 +1343,126 @@
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
+        },
+        {
+          "name": "UnitConv",
+          "url": "https://unitconv.online/",
+          "description": "Free engineering unit converter for length, area, pressure, energy and more."
+        },
+        {
+          "name": "Calculation Hub Concrete Volume Calculator",
+          "url": "https://calculation-hub.com/construction/concrete-volume",
+          "description": "Free concrete volume and waste estimates; not structural or mix-design advice."
+        },
+        {
+          "name": "Concrete Calculator Hub",
+          "url": "https://concreteestimatorhub.com/",
+          "description": "Concrete volume, bag count, slab, footing and material cost calculators."
+        },
+        {
+          "name": "RoofingCalculatorHQ",
+          "url": "https://roofingcalculatorhq.com",
+          "description": "Roof area, pitch, takeoff, snow/wind load and replacement cost calculators."
+        },
+        {
+          "name": "PitchCalc",
+          "url": "https://pitchcalc.com/?utm_source=github&utm_medium=github&utm_campaign=QuantumNovice_awesome-civil-engineering",
+          "description": "Free browser roof-math tools for pitch, area, rafters, and shingle bundles."
+        },
+        {
+          "name": "Room Meadow Deck Board Calculator",
+          "url": "https://roommeadow.com/deck-board-calculator",
+          "description": "Free rectangular deck board counts with stock lengths and pattern waste."
+        },
+        {
+          "name": "Roof Cost Data",
+          "url": "https://roofcostdata.com/roof-replacement-cost-calculator",
+          "description": "U.S. roof replacement cost estimator by size, material, tear-off and labor."
+        },
+        {
+          "name": "BuildRefs",
+          "url": "https://buildrefs.com",
+          "description": "Concrete, framing, NEC, Manual J and structural calculators citing their codes."
+        },
+        {
+          "name": "Concrete Network Calculator",
+          "url": "https://www.concretenetwork.com/concrete/howmuch/calculator.htm",
+          "description": "Concrete quantity calculator for slabs, footings, columns and premix bags."
+        },
+        {
+          "name": "Concrete Quantity",
+          "url": "https://concretequantity.com",
+          "description": "32 concrete calculators for slabs, footings, walls and stairs; metric/imperial."
+        },
+        {
+          "name": "Libre Calculator",
+          "url": "https://librecalculator.com/calculators/concrete/",
+          "description": "Concrete slab volume calculator with adjustable allowance and worked steps."
+        },
+        {
+          "name": "TrueToolCalc",
+          "url": "https://truetoolcalc.com/",
+          "description": "Concrete, masonry, flooring and roofing calculators with formulas and examples."
+        },
+        {
+          "name": "Hexvan Trade Calculators",
+          "url": "https://hexvan.com/tools",
+          "description": "Trade calculators for concrete, brick, tile, paint, voltage drop and BTU sizing."
+        },
+        {
+          "name": "Level Commercial Building Value & Trade Expenditure Calculator",
+          "url": "https://levelcfo.com/tools/building-revenue-calculator/",
+          "description": "US commercial building replacement value and 17-trade O&M/capex cost model."
+        },
+        {
+          "name": "YardCalc",
+          "url": "https://getyardcalc.com/",
+          "description": "Concrete, asphalt, gravel and sand quantity and cost calculators."
+        },
+        {
+          "name": "ProjectCalcs",
+          "url": "https://projectcalcs.com/",
+          "description": "Material quantity calculators for concrete, brick, rebar, flooring and roofing."
+        },
+        {
+          "name": "Modern CFO Cost Segregation Calculator",
+          "url": "https://freecostseg.com/calculator/",
+          "description": "Cost segregation calculator estimating accelerated depreciation tax savings."
+        },
+        {
+          "name": "Site Docs Pack Calculators",
+          "url": "https://sitedocs.bongshai.com/calculators/",
+          "description": "Concrete, footing, rebar, steel weight, stair and roof calculators, US/metric."
+        },
+        {
+          "name": "Construclytic",
+          "url": "https://construclytic.com/",
+          "description": "Free construction calculators with visible formulas; no sign-up."
+        },
+        {
+          "name": "Build Calculator",
+          "url": "https://www.buildcalculator.org/",
+          "description": "Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt."
+        },
+        {
+          "name": "cv.cm Concrete Calculator",
+          "url": "https://cv.cm/en/concrete/",
+          "description": "Slab, footing, wall, column, tube and stair volume with waste and bag counts."
+        },
+        {
+          "name": "ProofGrit CMT Calculators",
+          "url": "https://proofgrit.com/tools",
+          "description": "Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS."
+        },
+        {
+          "name": "Alsaba Cloud Rebar Weight Calculator",
+          "url": "https://alsaba.cloud/en/tools/rebar-weight",
+          "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
+        },
+        {
+          "name": "BuilderCharts",
+          "url": "https://buildercharts.com",
+          "description": "US wood-framing calculators and span charts citing their 2024 IRC tables."
         }
       ],
       "sections": [

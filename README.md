@@ -327,6 +327,30 @@
 
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
+- [UnitConv](https://unitconv.online/) - Free engineering unit converter for length, area, pressure, energy and more.
+- [Calculation Hub Concrete Volume Calculator](https://calculation-hub.com/construction/concrete-volume) - Free concrete volume and waste estimates; not structural or mix-design advice.
+- [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete volume, bag count, slab, footing and material cost calculators.
+- [RoofingCalculatorHQ](https://roofingcalculatorhq.com) - Roof area, pitch, takeoff, snow/wind load and replacement cost calculators.
+- [PitchCalc](https://pitchcalc.com/?utm_source=github&utm_medium=github&utm_campaign=QuantumNovice_awesome-civil-engineering) - Free browser roof-math tools for pitch, area, rafters, and shingle bundles.
+- [Room Meadow Deck Board Calculator](https://roommeadow.com/deck-board-calculator) - Free rectangular deck board counts with stock lengths and pattern waste.
+- [Roof Cost Data](https://roofcostdata.com/roof-replacement-cost-calculator) - U.S. roof replacement cost estimator by size, material, tear-off and labor.
+- [BuildRefs](https://buildrefs.com) - Concrete, framing, NEC, Manual J and structural calculators citing their codes.
+- [Concrete Network Calculator](https://www.concretenetwork.com/concrete/howmuch/calculator.htm) - Concrete quantity calculator for slabs, footings, columns and premix bags.
+- [Concrete Quantity](https://concretequantity.com) - 32 concrete calculators for slabs, footings, walls and stairs; metric/imperial.
+- [Libre Calculator](https://librecalculator.com/calculators/concrete/) - Concrete slab volume calculator with adjustable allowance and worked steps.
+- [TrueToolCalc](https://truetoolcalc.com/) - Concrete, masonry, flooring and roofing calculators with formulas and examples.
+- [Hexvan Trade Calculators](https://hexvan.com/tools) - Trade calculators for concrete, brick, tile, paint, voltage drop and BTU sizing.
+- [Level Commercial Building Value & Trade Expenditure Calculator](https://levelcfo.com/tools/building-revenue-calculator/) - US commercial building replacement value and 17-trade O&M/capex cost model.
+- [YardCalc](https://getyardcalc.com/) - Concrete, asphalt, gravel and sand quantity and cost calculators.
+- [ProjectCalcs](https://projectcalcs.com/) - Material quantity calculators for concrete, brick, rebar, flooring and roofing.
+- [Modern CFO Cost Segregation Calculator](https://freecostseg.com/calculator/) - Cost segregation calculator estimating accelerated depreciation tax savings.
+- [Site Docs Pack Calculators](https://sitedocs.bongshai.com/calculators/) - Concrete, footing, rebar, steel weight, stair and roof calculators, US/metric.
+- [Construclytic](https://construclytic.com/) - Free construction calculators with visible formulas; no sign-up.
+- [Build Calculator](https://www.buildcalculator.org/) - Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt.
+- [cv.cm Concrete Calculator](https://cv.cm/en/concrete/) - Slab, footing, wall, column, tube and stair volume with waste and bag counts.
+- [ProofGrit CMT Calculators](https://proofgrit.com/tools) - Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS.
+- [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
+- [BuilderCharts](https://buildercharts.com) - US wood-framing calculators and span charts citing their 2024 IRC tables.
 
 ### Structure Analysis
 
