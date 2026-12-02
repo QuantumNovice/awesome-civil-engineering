@@ -465,6 +465,7 @@
 - [STACK](https://www.stackct.com/) - Cloud takeoff and estimating.
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
+- [ThePriceChart](https://thepricechart.com/) - Free U.S. BLS Producer Price Index (PPI) construction material escalation calculators, 19-state DOT price-adjustment guides, and CC0-1.0 revision datasets (DOI 10.5281/zenodo.24755641).
 
 ## Spreadsheet
 
