@@ -1975,6 +1975,11 @@
           "name": "RSMeans Data",
           "url": "https://www.rsmeans.com/",
           "description": "Construction cost database for estimating."
+        },
+        {
+          "name": "ThePriceChart",
+          "url": "https://thepricechart.com/",
+          "description": "Free U.S. BLS Producer Price Index (PPI) construction material escalation calculators, 19-state DOT price-adjustment guides, and CC0-1.0 revision datasets (DOI 10.5281/zenodo.24755641)."
         }
       ]
     },
