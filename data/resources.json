@@ -1540,6 +1540,11 @@
           "name": "LinceCAD",
           "url": "https://www.lincecad.com/en/",
           "description": "Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively."
+        },
+        {
+          "name": "TrueDraft CAD",
+          "url": "https://www.truedraftcad.com/",
+          "description": "Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export."
         }
       ]
     },
