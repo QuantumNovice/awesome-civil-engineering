@@ -345,6 +345,7 @@
 - [cv.cm Concrete Calculator](https://cv.cm/en/concrete/) - Slab, footing, wall, column, tube and stair volume with waste and bag counts.
 - [ProofGrit CMT Calculators](https://proofgrit.com/tools) - Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS.
 - [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
+- [Bidbacker Bid Deadline Calculator](https://bidbacker.com/bid-deadline-calculator?utm_source=awesomecivil&utm_medium=github&utm_campaign=bidbacker) - Working days left before a bid date, the day supplier quote requests must go out, and a calendar file of every date.
 
 ### Structure Analysis
 
