@@ -1433,6 +1433,11 @@
           "name": "Alsaba Cloud Rebar Weight Calculator",
           "url": "https://alsaba.cloud/en/tools/rebar-weight",
           "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
+        },
+        {
+          "name": "Bidbacker Bid Deadline Calculator",
+          "url": "https://bidbacker.com/bid-deadline-calculator?utm_source=awesomecivil&utm_medium=github&utm_campaign=bidbacker",
+          "description": "Working days left before a bid date, the day supplier quote requests must go out, and a calendar file of every date."
         }
       ],
       "sections": [
