@@ -2294,6 +2294,11 @@
               "name": "Landlab",
               "url": "https://landlab.csdms.io/",
               "description": "Earth-surface process and landscape modeling."
+            },
+            {
+              "name": "timoshenko",
+              "url": "https://github.com/Ayberkrk/timoshenko",
+              "description": "Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows."
             }
           ]
         },
