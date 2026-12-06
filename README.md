@@ -536,6 +536,7 @@
 - [xarray](https://xarray.dev/) - Labeled N-dimensional arrays for climate and hydrology data.
 - [Gmsh](https://gmsh.info/) - Finite element mesh generator with a Python API.
 - [Landlab](https://landlab.csdms.io/) - Earth-surface process and landscape modeling.
+- [timoshenko](https://github.com/Ayberkrk/timoshenko) - Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows.
 
 ### JavaScript
 
