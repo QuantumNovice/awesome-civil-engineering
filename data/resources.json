@@ -1433,6 +1433,11 @@
           "name": "Alsaba Cloud Rebar Weight Calculator",
           "url": "https://alsaba.cloud/en/tools/rebar-weight",
           "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
+        },
+        {
+          "name": "Billsmith Construction Calculators",
+          "url": "https://billsmith.app/calculators/",
+          "description": "Concrete, rebar, joist span, stair, roof pitch and voltage drop calculators."
         }
       ],
       "sections": [
