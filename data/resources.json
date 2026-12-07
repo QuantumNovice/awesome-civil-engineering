@@ -1430,6 +1430,11 @@
           "description": "Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS."
         },
         {
+          "name": "EstimatorSuite Construction Calculators",
+          "url": "https://estimatorsuite.com/calculators/",
+          "description": "Free construction calculators for concrete, roofing, HVAC, drywall, and more."
+        },
+        {
           "name": "Alsaba Cloud Rebar Weight Calculator",
           "url": "https://alsaba.cloud/en/tools/rebar-weight",
           "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
