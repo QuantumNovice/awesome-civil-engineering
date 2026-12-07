@@ -1445,6 +1445,11 @@
           "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
         },
         {
+          "name": "BuilderCharts",
+          "url": "https://buildercharts.com",
+          "description": "US wood-framing calculators and span charts citing their 2024 IRC tables."
+        },
+        {
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."

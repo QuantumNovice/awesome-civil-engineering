@@ -347,6 +347,7 @@
 - [ProofGrit CMT Calculators](https://proofgrit.com/tools) - Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS.
 - [EstimatorSuite Construction Calculators](https://estimatorsuite.com/calculators/) - Free construction calculators for concrete, roofing, HVAC, drywall, and more.
 - [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
+- [BuilderCharts](https://buildercharts.com) - US wood-framing calculators and span charts citing their 2024 IRC tables.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
 
 ### Structure Analysis
