@@ -466,6 +466,7 @@
 - [STACK](https://www.stackct.com/) - Cloud takeoff and estimating.
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
+- [SmartBizCalc](https://smartbizcalc.com) - Free web-based pricing and cost calculators for contractors: job markup, profit margin, contractor bid calculators for 50+ trades, break-even analysis, overhead rate, and equipment financing. No sign-up required.
 
 ## Spreadsheet
 
