@@ -296,6 +296,7 @@
 - [Polycam](https://poly.cam/) - Mobile LiDAR and photogrammetry scanning for phones and tablets.
 - [KIRI Engine](https://www.kiriengine.app/) - Mobile and web photogrammetry and 3D Gaussian splatting.
 - [Mini5Planner](https://www.anleggtech.no/en/mini5planner) - Photogrammetry flight planner for DJI Fly drones that exports WPML KMZ missions.
+- [SiteView360](https://www.anleggtech.no/en/siteview360) - Turns 360 camera or phone video of a site walk into a Street View-style tour on a map.
 
 ## Calculations
 
@@ -344,12 +345,15 @@
 - [Build Calculator](https://www.buildcalculator.org/) - Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt.
 - [cv.cm Concrete Calculator](https://cv.cm/en/concrete/) - Slab, footing, wall, column, tube and stair volume with waste and bag counts.
 - [ProofGrit CMT Calculators](https://proofgrit.com/tools) - Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS.
+- [EstimatorSuite Construction Calculators](https://estimatorsuite.com/calculators/) - Free construction calculators for concrete, roofing, HVAC, drywall, and more.
 - [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
+- [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
 
 ### Structure Analysis
 
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/) - Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber.
+- [EduBeam](https://run.edubeam.app/) - Open-source 2D beam, frame and truss analysis with moment, shear and deflection.
 - [RodX Beam Calculator](https://rodxcalc.com/beam-calculator) - Continuous beam analysis with hinges, reactions, shear, moment and deflection.
 
 ## Drafting
@@ -371,6 +375,7 @@
 - [Horezmi](https://horezmi.com/) - Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers.
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export.
+- [ArchLang](https://archlang.uk/) - Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong.
 
 ## 3D Modelling
 
@@ -457,6 +462,7 @@
 - [Asta Powerproject](https://eleco.com/products/asta/asta-powerproject/) - Construction planning and scheduling.
 - [ProjectLibre](https://www.projectlibre.com/) - Open-source project scheduling compatible with Microsoft Project.
 - [GanttProject](https://www.ganttproject.biz/) - Free desktop Gantt chart scheduling.
+- [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded.
 
 ## Cost Estimating & Quantity Takeoff
 
@@ -466,6 +472,7 @@
 - [STACK](https://www.stackct.com/) - Cloud takeoff and estimating.
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
+- [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
 
 ## Spreadsheet
 
@@ -537,6 +544,7 @@
 - [xarray](https://xarray.dev/) - Labeled N-dimensional arrays for climate and hydrology data.
 - [Gmsh](https://gmsh.info/) - Finite element mesh generator with a Python API.
 - [Landlab](https://landlab.csdms.io/) - Earth-surface process and landscape modeling.
+- [timoshenko](https://github.com/Ayberkrk/timoshenko) - Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows.
 
 ### JavaScript
 
