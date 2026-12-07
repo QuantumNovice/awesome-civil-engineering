@@ -79,6 +79,7 @@
 - [MIKE+](https://www.dhigroup.com/technologies/mikepoweredbydhi/mikeplus) - Integrated modeling of water distribution, sewer, and river networks.
 - [HEC-ResSim](https://www.hec.usace.army.mil/software/hec-ressim/) - USACE reservoir operations simulation.
 - [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Open-source pipe network solver for steady and transient hydraulics with pumps, valves, and tanks, usable in the browser or from Python.
+- [Fluid Network Studio](https://www.fluidnetworkstudio.com) - Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, with 31 public verification cases.
 
 ## Structural Analysis & Design Software
 
@@ -326,6 +327,7 @@
 - [Concrete Calculator Hub](https://concreteestimatorhub.com/) - Concrete volume, bag count, slab, footing and material cost calculators.
 - [RoofingCalculatorHQ](https://roofingcalculatorhq.com) - Roof area, pitch, takeoff, snow/wind load and replacement cost calculators.
 - [PitchCalc](https://pitchcalc.com/?utm_source=github&utm_medium=github&utm_campaign=QuantumNovice_awesome-civil-engineering) - Free browser roof-math tools for pitch, area, rafters, and shingle bundles.
+- [Room Meadow Deck Board Calculator](https://roommeadow.com/deck-board-calculator) - Free rectangular deck board counts with stock lengths and pattern waste.
 - [Roof Cost Data](https://roofcostdata.com/roof-replacement-cost-calculator) - U.S. roof replacement cost estimator by size, material, tear-off and labor.
 - [BuildRefs](https://buildrefs.com) - Concrete, framing, NEC, Manual J and structural calculators citing their codes.
 - [Concrete Network Calculator](https://www.concretenetwork.com/concrete/howmuch/calculator.htm) - Concrete quantity calculator for slabs, footings, columns and premix bags.
@@ -343,11 +345,14 @@
 - [cv.cm Concrete Calculator](https://cv.cm/en/concrete/) - Slab, footing, wall, column, tube and stair volume with waste and bag counts.
 - [ProofGrit CMT Calculators](https://proofgrit.com/tools) - Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS.
 - [EstimatorSuite Construction Calculators](https://estimatorsuite.com/calculators/) - Free construction calculators for concrete, roofing, HVAC, drywall, and more.
+- [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
+- [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
 
 ### Structure Analysis
 
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
 - [Calculadora Estructuras](https://www.calculadoraestructuras.es/) - Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber.
+- [EduBeam](https://run.edubeam.app/) - Open-source 2D beam, frame and truss analysis with moment, shear and deflection.
 - [RodX Beam Calculator](https://rodxcalc.com/beam-calculator) - Continuous beam analysis with hinges, reactions, shear, moment and deflection.
 
 ## Drafting
@@ -368,6 +373,7 @@
 - [progeCAD](https://www.progesoft.com/) - DWG-compatible CAD software.
 - [Horezmi](https://horezmi.com/) - Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers.
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
+- [ArchLang](https://archlang.uk/) - Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong.
 
 ## 3D Modelling
 
@@ -534,6 +540,7 @@
 - [xarray](https://xarray.dev/) - Labeled N-dimensional arrays for climate and hydrology data.
 - [Gmsh](https://gmsh.info/) - Finite element mesh generator with a Python API.
 - [Landlab](https://landlab.csdms.io/) - Earth-surface process and landscape modeling.
+- [timoshenko](https://github.com/Ayberkrk/timoshenko) - Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows.
 
 ### JavaScript
 
