@@ -209,6 +209,11 @@
           "name": "OpenFLUME",
           "url": "https://github.com/OpenFLUME/OpenFLUME",
           "description": "Open-source pipe network solver for steady and transient hydraulics with pumps, valves, and tanks, usable in the browser or from Python."
+        },
+        {
+          "name": "Fluid Network Studio",
+          "url": "https://www.fluidnetworkstudio.com",
+          "description": "Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, with 31 public verification cases."
         }
       ]
     },
@@ -1340,6 +1345,11 @@
           "description": "Free browser roof-math tools for pitch, area, rafters, and shingle bundles."
         },
         {
+          "name": "Room Meadow Deck Board Calculator",
+          "url": "https://roommeadow.com/deck-board-calculator",
+          "description": "Free rectangular deck board counts with stock lengths and pattern waste."
+        },
+        {
           "name": "Roof Cost Data",
           "url": "https://roofcostdata.com/roof-replacement-cost-calculator",
           "description": "U.S. roof replacement cost estimator by size, material, tear-off and labor."
@@ -1423,6 +1433,16 @@
           "name": "EstimatorSuite Construction Calculators",
           "url": "https://estimatorsuite.com/calculators/",
           "description": "Free construction calculators for concrete, roofing, HVAC, drywall, and more."
+        },
+        {
+          "name": "Alsaba Cloud Rebar Weight Calculator",
+          "url": "https://alsaba.cloud/en/tools/rebar-weight",
+          "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
+        },
+        {
+          "name": "PolyCalc",
+          "url": "https://www.polycalc.online/beam-calculator",
+          "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
         }
       ],
       "sections": [
@@ -1438,6 +1458,11 @@
               "name": "Calculadora Estructuras",
               "url": "https://www.calculadoraestructuras.es/",
               "description": "Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber."
+            },
+            {
+              "name": "EduBeam",
+              "url": "https://run.edubeam.app/",
+              "description": "Open-source 2D beam, frame and truss analysis with moment, shear and deflection."
             },
             {
               "name": "RodX Beam Calculator",
@@ -1530,6 +1555,11 @@
           "name": "LinceCAD",
           "url": "https://www.lincecad.com/en/",
           "description": "Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively."
+        },
+        {
+          "name": "ArchLang",
+          "url": "https://archlang.uk/",
+          "description": "Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong."
         }
       ]
     },
@@ -2284,6 +2314,11 @@
               "name": "Landlab",
               "url": "https://landlab.csdms.io/",
               "description": "Earth-surface process and landscape modeling."
+            },
+            {
+              "name": "timoshenko",
+              "url": "https://github.com/Ayberkrk/timoshenko",
+              "description": "Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows."
             }
           ]
         },
