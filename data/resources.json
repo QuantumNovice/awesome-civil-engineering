@@ -2015,6 +2015,11 @@
           "name": "Vynoriq PlanMark",
           "url": "https://vynoriq.com/tools/planmark/",
           "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
+        },
+        {
+          "name": "U.S. Residential Material Takeoff 2026 Dataset",
+          "url": "https://github.com/WooodHead/us-residential-concrete-gravel-lumber-framing-2026-dataset",
+          "description": "MIT-licensed concrete, gravel, lumber & framing CSV/JSON dataset and Python CLI."
         }
       ]
     },

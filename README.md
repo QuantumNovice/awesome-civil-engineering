@@ -473,6 +473,7 @@
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
+- [U.S. Residential Material Takeoff 2026 Dataset](https://github.com/WooodHead/us-residential-concrete-gravel-lumber-framing-2026-dataset) - MIT-licensed concrete, gravel, lumber & framing CSV/JSON dataset and Python CLI.
 
 ## Spreadsheet
 
