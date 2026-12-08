@@ -2020,6 +2020,11 @@
           "name": "Vynoriq PlanMark",
           "url": "https://vynoriq.com/tools/planmark/",
           "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
+        },
+        {
+          "name": "ThePriceChart Construction PPI & DOT Crosswalk",
+          "url": "https://thepricechart.com/crosswalk/",
+          "description": "Open CC0-1.0 crosswalk mapping U.S. BLS Producer Price Index (PPI) construction series to 27 publicly indexed State DOT asphalt, fuel, and steel price-adjustment specifications, with downloadable CSV/XLSX tables and revision datasets (DOI 10.5281/zenodo.24755641)."
         }
       ]
     },
