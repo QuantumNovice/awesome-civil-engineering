@@ -348,6 +348,7 @@
 - [EstimatorSuite Construction Calculators](https://estimatorsuite.com/calculators/) - Free construction calculators for concrete, roofing, HVAC, drywall, and more.
 - [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
+- [RoofHelm](https://www.roofhelm.com/) - ASCE 7-22 roof snow load calculator showing every factor; not a stamped design.
 
 ### Structure Analysis
 

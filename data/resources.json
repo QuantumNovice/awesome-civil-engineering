@@ -1448,6 +1448,11 @@
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
+        },
+        {
+          "name": "RoofHelm",
+          "url": "https://www.roofhelm.com/",
+          "description": "ASCE 7-22 roof snow load calculator showing every factor; not a stamped design."
         }
       ],
       "sections": [
