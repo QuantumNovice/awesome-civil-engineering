@@ -1103,6 +1103,11 @@
           "name": "BIMvision",
           "url": "https://bimvision.eu/",
           "description": "Free IFC model viewer."
+        },
+        {
+          "name": "Awesome AECO",
+          "url": "https://github.com/awesome-aeco/Awesome-AECO",
+          "description": "Curated list of open-source tools for BIM, IFC, CAD, simulation, digital twins and construction, with a searchable web directory and an MCP server."
         }
       ]
     },

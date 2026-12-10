@@ -273,6 +273,7 @@
 - [Oracle Aconex](https://www.oracle.com/construction-engineering/aconex/) - Common data environment for document control on large projects.
 - [Dynamo](https://dynamobim.org/) - Visual programming for Revit and Civil 3D.
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
+- [Awesome AECO](https://github.com/awesome-aeco/Awesome-AECO) - Curated list of open-source tools for BIM, IFC, CAD, simulation, digital twins and construction, with a searchable web directory and an MCP server.
 
 ## Reality Capture & Surveying
 
