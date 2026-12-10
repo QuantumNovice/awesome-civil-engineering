@@ -1410,46 +1410,6 @@
           "description": "Material quantity calculators for concrete, brick, rebar, flooring and roofing."
         },
         {
-          "name": "Modern CFO Cost Segregation Calculator",
-          "url": "https://freecostseg.com/calculator/",
-          "description": "Cost segregation calculator estimating accelerated depreciation tax savings."
-        },
-        {
-          "name": "Site Docs Pack Calculators",
-          "url": "https://sitedocs.bongshai.com/calculators/",
-          "description": "Concrete, footing, rebar, steel weight, stair and roof calculators, US/metric."
-        },
-        {
-          "name": "Construclytic",
-          "url": "https://construclytic.com/",
-          "description": "Free construction calculators with visible formulas; no sign-up."
-        },
-        {
-          "name": "Build Calculator",
-          "url": "https://www.buildcalculator.org/",
-          "description": "Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt."
-        },
-        {
-          "name": "cv.cm Concrete Calculator",
-          "url": "https://cv.cm/en/concrete/",
-          "description": "Slab, footing, wall, column, tube and stair volume with waste and bag counts."
-        },
-        {
-          "name": "ProofGrit CMT Calculators",
-          "url": "https://proofgrit.com/tools",
-          "description": "Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS."
-        },
-        {
-          "name": "EstimatorSuite Construction Calculators",
-          "url": "https://estimatorsuite.com/calculators/",
-          "description": "Free construction calculators for concrete, roofing, HVAC, drywall, and more."
-        },
-        {
-          "name": "Alsaba Cloud Rebar Weight Calculator",
-          "url": "https://alsaba.cloud/en/tools/rebar-weight",
-          "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
-        },
-        {
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
