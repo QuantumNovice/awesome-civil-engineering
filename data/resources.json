@@ -2024,7 +2024,7 @@
         {
           "name": "ThePriceChart Construction PPI & DOT Crosswalk",
           "url": "https://thepricechart.com/crosswalk/",
-          "description": "Open CC0-1.0 crosswalk mapping U.S. BLS Producer Price Index (PPI) construction series to 27 publicly indexed State DOT asphalt, fuel, and steel price-adjustment specifications, with downloadable CSV/XLSX tables and revision datasets (DOI 10.5281/zenodo.24755641)."
+          "description": "Open CC0-1.0 crosswalk mapping U.S. BLS Producer Price Index (PPI) construction series across 27 states' publicly indexed DOT asphalt, fuel, and steel price-adjustment rules, with downloadable CSV/XLSX tables and revision datasets (DOI 10.5281/zenodo.24755641)."
         }
       ]
     },
