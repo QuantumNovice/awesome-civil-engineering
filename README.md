@@ -474,6 +474,7 @@
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
+- [ThePriceChart Construction PPI & DOT Crosswalk](https://thepricechart.com/crosswalk/) - Open CC0-1.0 crosswalk mapping U.S. BLS Producer Price Index (PPI) construction series across 27 states' publicly indexed DOT asphalt, fuel, and steel price-adjustment rules, with downloadable CSV/XLSX tables and revision datasets (DOI 10.5281/zenodo.24755641).
 
 ## Spreadsheet
 
