@@ -340,14 +340,6 @@
 - [Level Commercial Building Value & Trade Expenditure Calculator](https://levelcfo.com/tools/building-revenue-calculator/) - US commercial building replacement value and 17-trade O&M/capex cost model.
 - [YardCalc](https://getyardcalc.com/) - Concrete, asphalt, gravel and sand quantity and cost calculators.
 - [ProjectCalcs](https://projectcalcs.com/) - Material quantity calculators for concrete, brick, rebar, flooring and roofing.
-- [Modern CFO Cost Segregation Calculator](https://freecostseg.com/calculator/) - Cost segregation calculator estimating accelerated depreciation tax savings.
-- [Site Docs Pack Calculators](https://sitedocs.bongshai.com/calculators/) - Concrete, footing, rebar, steel weight, stair and roof calculators, US/metric.
-- [Construclytic](https://construclytic.com/) - Free construction calculators with visible formulas; no sign-up.
-- [Build Calculator](https://www.buildcalculator.org/) - Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt.
-- [cv.cm Concrete Calculator](https://cv.cm/en/concrete/) - Slab, footing, wall, column, tube and stair volume with waste and bag counts.
-- [ProofGrit CMT Calculators](https://proofgrit.com/tools) - Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS.
-- [EstimatorSuite Construction Calculators](https://estimatorsuite.com/calculators/) - Free construction calculators for concrete, roofing, HVAC, drywall, and more.
-- [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
 
 ### Structure Analysis
