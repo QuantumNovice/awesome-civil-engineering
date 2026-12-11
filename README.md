@@ -325,6 +325,7 @@
 
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
+- [SafetyCodePrep Crane & Rigging Calculator](https://safetycodeprep.com/tools/crane-load-chart-sling-tension-calculator/) - Free crane load chart, sling L/H tension & OSHA Table A tools; no signup.
 
 ### Structure Analysis
 
