@@ -440,6 +440,7 @@
 - [ProjectLibre](https://www.projectlibre.com/) - Open-source project scheduling compatible with Microsoft Project.
 - [GanttProject](https://www.ganttproject.biz/) - Free desktop Gantt chart scheduling.
 - [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded.
+- [DCMA 14-point schedule health check (os.construction)](https://os.construction/tools/schedule-health-check) - Free browser check of a Primavera P6 .xer against the 14 DCMA metrics, listing failing activities; files are not uploaded.
 
 ## Cost Estimating & Quantity Takeoff
 
