@@ -1333,6 +1333,11 @@
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
+        },
+        {
+          "name": "SafetyCodePrep Crane & Rigging Calculator",
+          "url": "https://safetycodeprep.com/tools/crane-load-chart-sling-tension-calculator/",
+          "description": "Free crane load chart, sling L/H tension & OSHA Table A tools; no signup."
         }
       ],
       "sections": [
