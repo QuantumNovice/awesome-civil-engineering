@@ -1860,6 +1860,11 @@
           "name": "Vynoriq XER Viewer",
           "url": "https://vynoriq.com/tools/xer-viewer/",
           "description": "Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded."
+        },
+        {
+          "name": "DCMA 14-point schedule health check (os.construction)",
+          "url": "https://os.construction/tools/schedule-health-check",
+          "description": "Free browser check of a Primavera P6 .xer against the 14 DCMA metrics, listing failing activities; files are not uploaded."
         }
       ]
     },
