@@ -45,6 +45,7 @@
 - [Autodesk Construction Cloud](https://construction.autodesk.com/) - Cloud platform for design collaboration, model coordination, build workflows, and operations handover.
 - [Trimble Connect](https://www.trimble.com/en/products/trimble-connect) - Common data environment for BIM and construction collaboration.
 - [Typst](https://typst.app/docs/) - Open-source markup-based typesetting system for fast, reproducible technical reports with equations, references, and templates.
+- [File Manager Toolkit](https://filemanagertoolkit.com/) - Free browser tools for drawing sets: rename PDFs from the title block, drawing register to Excel, export PDF comments to Excel, RFI and submittal logs. Files stay on your computer.
 
 ## Water Resources & Drainage
 
