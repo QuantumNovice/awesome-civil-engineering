@@ -450,6 +450,7 @@
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
+- [AU Construction & Trades AI Quoting Benchmark](https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/) - Free Australian construction quoting and margin-drift calculator with MIT CLI.
 
 ## Spreadsheet
 
