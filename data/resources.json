@@ -1900,6 +1900,11 @@
           "name": "Vynoriq PlanMark",
           "url": "https://vynoriq.com/tools/planmark/",
           "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
+        },
+        {
+          "name": "AU Construction & Trades AI Quoting Benchmark",
+          "url": "https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/",
+          "description": "Free Australian construction quoting and margin-drift calculator with MIT CLI."
         }
       ]
     },
