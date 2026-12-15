@@ -1103,6 +1103,11 @@
           "name": "BIMvision",
           "url": "https://bimvision.eu/",
           "description": "Free IFC model viewer."
+        },
+        {
+          "name": "ReviX",
+          "url": "https://scorpion30.github.io/revix-for-revit/",
+          "description": "Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection."
         }
       ]
     },

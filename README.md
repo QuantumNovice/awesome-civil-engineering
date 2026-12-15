@@ -273,7 +273,7 @@
 - [Oracle Aconex](https://www.oracle.com/construction-engineering/aconex/) - Common data environment for document control on large projects.
 - [Dynamo](https://dynamobim.org/) - Visual programming for Revit and Civil 3D.
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
-- [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027): sheets and views manager, rooms, parameters, distributed export, and AI Connect for Claude/ChatGPT.
+- [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection.
 
 ## Reality Capture & Surveying
 
