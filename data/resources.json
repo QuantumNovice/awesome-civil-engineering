@@ -1115,6 +1115,11 @@
           "description": "Free IFC model viewer."
         },
         {
+          "name": "Open Structural BIM Course",
+          "url": "https://github.com/sabaazdn73/open-structural-bim-course",
+          "description": "Open-source course in structural BIM modelling with FreeCAD and Bonsai, with an automatic checker that grades IFC models."
+        },
+        {
           "name": "ReviX",
           "url": "https://scorpion30.github.io/revix-for-revit/",
           "description": "Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection."
