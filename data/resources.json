@@ -49,6 +49,11 @@
           "name": "Typst",
           "url": "https://typst.app/docs/",
           "description": "Open-source markup-based typesetting system for fast, reproducible technical reports with equations, references, and templates."
+        },
+        {
+          "name": "File Manager Toolkit",
+          "url": "https://filemanagertoolkit.com/",
+          "description": "Free browser tools for drawing sets: rename PDFs from the title block, drawing register to Excel, export PDF comments to Excel, RFI and submittal logs. Files stay on your computer."
         }
       ]
     },
