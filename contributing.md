@@ -64,6 +64,7 @@ avoid duplicates.
 - [@QuantumNovice](https://github.com/QuantumNovice)
 - [@saguiitay](https://github.com/saguiitay)
 - [@samtlyoung](https://github.com/samtlyoung)
+- [@scorpion30](https://github.com/scorpion30)
 - [@sharafutdinovdi](https://github.com/sharafutdinovdi)
 - [@thomaspoliq](https://github.com/thomaspoliq)
 - [@tommypurcell](https://github.com/tommypurcell)
