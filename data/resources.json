@@ -1233,6 +1233,11 @@
           "name": "SiteView360",
           "url": "https://www.anleggtech.no/en/siteview360",
           "description": "Turns 360 camera or phone video of a site walk into a Street View-style tour on a map."
+        },
+        {
+          "name": "CADground",
+          "url": "https://github.com/flatlogic/cadground",
+          "description": "Open-source 3D agent harness for inspecting and measuring real-world scans and reconstructing editable CAD geometry."
         }
       ]
     },
