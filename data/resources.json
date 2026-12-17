@@ -1479,6 +1479,11 @@
           "name": "BuilderCharts",
           "url": "https://buildercharts.com",
           "description": "US wood-framing calculators and span charts citing their 2024 IRC tables."
+        },
+        {
+          "name": "RoofEstimateCalc",
+          "url": "https://roofestimatecalc.com/",
+          "description": "20 free US roofing geometry, pitch, snow load & BOM PDF calculators; no signup."
         }
       ],
       "sections": [
