@@ -303,6 +303,7 @@
 - [KIRI Engine](https://www.kiriengine.app/) - Mobile and web photogrammetry and 3D Gaussian splatting.
 - [Mini5Planner](https://www.anleggtech.no/en/mini5planner) - Photogrammetry flight planner for DJI Fly drones that exports WPML KMZ missions.
 - [SiteView360](https://www.anleggtech.no/en/siteview360) - Turns 360 camera or phone video of a site walk into a Street View-style tour on a map.
+- [CADground](https://github.com/flatlogic/cadground) - Open-source 3D agent harness for inspecting and measuring real-world scans and reconstructing editable CAD geometry.
 
 ## Calculations
 
