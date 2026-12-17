@@ -277,6 +277,7 @@
 - [Oracle Aconex](https://www.oracle.com/construction-engineering/aconex/) - Common data environment for document control on large projects.
 - [Dynamo](https://dynamobim.org/) - Visual programming for Revit and Civil 3D.
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
+- [Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course) - Open-source course in structural BIM modelling with FreeCAD and Bonsai, with an automatic checker that grades IFC models.
 - [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection.
 
 ## Reality Capture & Surveying
