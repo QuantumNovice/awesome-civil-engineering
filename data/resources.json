@@ -219,6 +219,12 @@
           "name": "Fluid Network Studio",
           "url": "https://www.fluidnetworkstudio.com",
           "description": "Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, and gas networks using air at a smaller size, with 41 public verification cases."
+        },
+        {
+          "name": "HyGeoWorks",
+          "url": "https://hygeoworks.com/en/",
+          "description": "Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 73/73 CC BY 4.0 public benchmarks (FHWA, ACADS, and EPA SWMM 5.2.4)."
+
         }
       ]
     },
