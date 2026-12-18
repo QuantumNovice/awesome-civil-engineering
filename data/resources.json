@@ -1601,6 +1601,11 @@
           "name": "ArchLang",
           "url": "https://archlang.uk/",
           "description": "Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong."
+        },
+        {
+          "name": "DatumGuard",
+          "url": "https://github.com/tjwnsdhfz/datumguard",
+          "description": "Reopens generated DXF floor plans to check wall continuity and room areas."
         }
       ]
     },
