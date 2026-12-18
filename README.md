@@ -83,7 +83,6 @@
 - [Fluid Network Studio](https://www.fluidnetworkstudio.com) - Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, and gas networks using air at a smaller size, with 41 public verification cases.
 - [HyGeoWorks](https://hygeoworks.com/en/) - Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 73/73 CC BY 4.0 public benchmarks (FHWA, ACADS, and EPA SWMM 5.2.4).
 
-
 ## Structural Analysis & Design Software
 
 - [SAP2000](https://www.csiamerica.com/products/sap2000) - General-purpose structural analysis and design by Computers and Structures, Inc.
@@ -383,6 +382,7 @@
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export.
 - [ArchLang](https://archlang.uk/) - Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong.
+- [DatumGuard](https://github.com/tjwnsdhfz/datumguard) - Reopens generated DXF floor plans to check wall continuity and room areas.
 
 ## 3D Modelling
 
