@@ -481,6 +481,7 @@
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
 - [U.S. Residential Material Takeoff 2026 Dataset](https://github.com/WooodHead/us-residential-concrete-gravel-lumber-framing-2026-dataset) - MIT-licensed concrete, gravel, and framing CSV/JSON dataset with Python CLI.
+- [Construction BOQ & Takeoff Templates](https://github.com/sibi-narendran/construction-boq-takeoff-templates) - MIT-licensed unlocked Excel BOQ and quantity takeoff templates for US CSI MasterFormat, AU ANZSMM, and UK NRM2 with worked drywall and roofing examples.
 
 ## Spreadsheet
 
