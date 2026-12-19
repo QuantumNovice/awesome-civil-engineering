@@ -1678,6 +1678,11 @@
           "description": "Visual programming environment for Rhino."
         },
         {
+          "name": "Grasshopper Site Ranker",
+          "url": "https://github.com/tjwnsdhfz/grasshopper-site-ranker",
+          "description": "Compare housing massing and site coverage in Grasshopper for Rhino 8 on Windows."
+        },
+        {
           "name": "OpenSCAD",
           "url": "https://openscad.org/about.html",
           "description": "Open-source script-based solid 3D CAD modeler for precise, reproducible, and parameterized geometry."
