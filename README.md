@@ -83,7 +83,6 @@
 - [Fluid Network Studio](https://www.fluidnetworkstudio.com) - Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, and gas networks using air at a smaller size, with 41 public verification cases.
 - [HyGeoWorks](https://hygeoworks.com/en/) - Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 73/73 CC BY 4.0 public benchmarks (FHWA, ACADS, and EPA SWMM 5.2.4).
 
-
 ## Structural Analysis & Design Software
 
 - [SAP2000](https://www.csiamerica.com/products/sap2000) - General-purpose structural analysis and design by Computers and Structures, Inc.
@@ -329,6 +328,7 @@
 
 ## Web Calculators
 
+- [CivilCalc India](https://homeauraconstruction.github.io/civilcalc-india/) - Offline material takeoffs, bar bending schedules and bills of quantities in INR.
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
 - [UnitConv](https://unitconv.online/) - Free engineering unit converter for length, area, pressure, energy and more.
