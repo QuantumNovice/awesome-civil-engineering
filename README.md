@@ -83,7 +83,6 @@
 - [Fluid Network Studio](https://www.fluidnetworkstudio.com) - Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, and gas networks using air at a smaller size, with 41 public verification cases.
 - [HyGeoWorks](https://hygeoworks.com/en/) - Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 73/73 CC BY 4.0 public benchmarks (FHWA, ACADS, and EPA SWMM 5.2.4).
 
-
 ## Structural Analysis & Design Software
 
 - [SAP2000](https://www.csiamerica.com/products/sap2000) - General-purpose structural analysis and design by Computers and Structures, Inc.
@@ -400,6 +399,7 @@
 - [Rhino.Inside.Revit](https://www.rhino3d.com/inside/revit/1.0/) - Rhino and Grasshopper inside Revit.
 - [Fint-Revit](https://github.com/QuantumNovice/fint-revit) - Desktop utility that detects installed Revit versions and manages their add-ins.
 - [Grasshopper](https://www.grasshopper3d.com/) - Visual programming environment for Rhino.
+- [Grasshopper Site Ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker) - Compare housing massing and site coverage in Grasshopper for Rhino 8 on Windows.
 - [OpenSCAD](https://openscad.org/about.html) - Open-source script-based solid 3D CAD modeler for precise, reproducible, and parameterized geometry.
 - [Allplan](https://www.allplan.com/) - BIM software for architecture, structural engineering, precast, and bridge design.
 - [Vectorworks Architect](https://www.vectorworks.net/en-US/architect) - BIM and CAD software for architectural design, documentation, and visualization.
