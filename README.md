@@ -278,6 +278,7 @@
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
 - [Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course) - Open-source course in structural BIM modelling with FreeCAD and Bonsai, with an automatic checker that grades IFC models.
 - [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection.
+- [Downloadlink Viewer](https://downloadlink.uk/bestand-openen) - Free browser viewer for IFC, Revit (RVT, approximate geometry), DWG, DXF, STEP and other building and CAD formats, with measuring, sections and component properties; without an account the file is read locally in the browser.
 
 ## Reality Capture & Surveying
 
