@@ -1361,7 +1361,12 @@
       "title": "Web Calculators",
       "items": [
         {
-          "name": "CivilCalc India",
+          "name": "HomeCostCalcPro",
+        "url": "https://homecostcalcpro.com",
+        "description": "24 free home construction calculators for concrete, drywall, paint, flooring, tile, roofing, framing, and remodel material and cost estimates."
+      },
+      {
+        "name": "CivilCalc India",
           "url": "https://homeauraconstruction.github.io/civilcalc-india/",
           "description": "Offline material takeoffs, bar bending schedules and bills of quantities in INR."
         },
