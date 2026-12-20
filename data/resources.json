@@ -1356,6 +1356,11 @@
       "title": "Web Calculators",
       "items": [
         {
+          "name": "CivilCalc India",
+          "url": "https://homeauraconstruction.github.io/civilcalc-india/",
+          "description": "Offline material takeoffs, bar bending schedules and bills of quantities in INR."
+        },
+        {
           "name": "ComplyOnSite",
           "url": "https://complyonsite.com/tools",
           "description": "Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup."
