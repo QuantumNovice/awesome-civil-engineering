@@ -330,6 +330,7 @@
 
 ## Web Calculators
 
+- [HomeCostCalcPro](https://homecostcalcpro.com) - 24 free home construction calculators for concrete, drywall, paint, flooring, tile, roofing, framing, and remodel material and cost estimates.
 - [CivilCalc India](https://homeauraconstruction.github.io/civilcalc-india/) - Offline material takeoffs, bar bending schedules and bills of quantities in INR.
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
