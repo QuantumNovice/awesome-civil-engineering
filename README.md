@@ -314,7 +314,6 @@
 - [Jupyter](https://jupyter.org/) - Interactive notebooks combining code, equations, and results.
 - [Calcs.com](https://calcs.com/) - Cloud structural calculations for beams, columns, and connections, formerly ClearCalcs.
 - [CalcTree](https://www.calctree.com/) - Collaborative engineering calculation documents.
-- [CalcBasis](https://calcbasis.com) - Open-source engineering calculation engine and MCP server for AI agents, with unit checking and standards citations. Threaded fasteners, welds and piping are available; structural steel, pressure vessels and heat exchangers, and loads are marked in progress.
 </details>
 
 <details>
