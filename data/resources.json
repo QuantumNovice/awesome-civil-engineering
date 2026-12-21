@@ -409,11 +409,6 @@
           "name": "LARSA 4D",
           "url": "https://www.larsa4d.com/",
           "description": "Bridge analysis and design with staged construction."
-        },
-        {
-          "name": "rebar-data",
-          "url": "https://rebarcount.com",
-          "description": "Reinforcement bar reference data for concrete design."
         }
       ]
     },
@@ -1135,11 +1130,6 @@
           "description": "Free IFC model viewer."
         },
         {
-          "name": "Open Structural BIM Course",
-          "url": "https://github.com/sabaazdn73/open-structural-bim-course",
-          "description": "Open-source course in structural BIM modelling with FreeCAD and Bonsai, with an automatic checker that grades IFC models."
-        },
-        {
           "name": "ReviX",
           "url": "https://scorpion30.github.io/revix-for-revit/",
           "description": "Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection."
@@ -1343,16 +1333,6 @@
           "name": "SymPy",
           "url": "https://docs.sympy.org/latest/index.html",
           "description": "Open-source Python library for symbolic algebra, equation solving, calculus, matrices, and engineering mathematics."
-        },
-        {
-          "name": "Construction Takeoff Practice Plans",
-          "url": "https://github.com/krflol/takeoff-field-tools-practice-plans",
-          "description": "Five free synthetic construction plan sets with answer schedules and a facilitator guide for practicing counts, lengths, areas, and volumes."
-        },
-        {
-          "name": "Construction Charts",
-          "url": "https://github.com/klm-labs/construction-charts",
-          "description": "CC BY 4.0 CSV and PDF tables: stair rise and run, roof pitch, board feet, concrete bags, crown angles."
         },
         {
           "name": "Jupyter",
@@ -1568,20 +1548,11 @@
           "url": "https://www.rhino3d.com/inside/revit/1.0/",
           "description": "Rhino and Grasshopper inside Revit."
         },
-        {
-          "name": "Fint-Revit",
-          "url": "https://github.com/QuantumNovice/fint-revit",
-          "description": "Desktop utility that detects installed Revit versions and manages their add-ins."
-        },
+
         {
           "name": "Grasshopper",
           "url": "https://www.grasshopper3d.com/",
           "description": "Visual programming environment for Rhino."
-        },
-        {
-          "name": "Grasshopper Site Ranker",
-          "url": "https://github.com/tjwnsdhfz/grasshopper-site-ranker",
-          "description": "Compare housing massing and site coverage in Grasshopper for Rhino 8 on Windows."
         },
         {
           "name": "OpenSCAD",
@@ -1962,11 +1933,6 @@
           "name": "Vynoriq PlanMark",
           "url": "https://vynoriq.com/tools/planmark/",
           "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
-        },
-        {
-          "name": "U.S. Residential Material Takeoff 2026 Dataset",
-          "url": "https://github.com/WooodHead/us-residential-concrete-gravel-lumber-framing-2026-dataset",
-          "description": "MIT-licensed concrete, gravel, and framing CSV/JSON dataset with Python CLI."
         }
       ]
     },
@@ -2198,11 +2164,6 @@
               "description": "Onshore geotechnical workflow: soil classification, lab testing, SPT/CPT interpretation, foundation design, soil dynamics, and liquefaction analysis."
             },
             {
-              "name": "ModifiedCamClay",
-              "url": "https://github.com/QuantumNovice/ModifiedCamClay",
-              "description": "Modified Cam Clay constitutive model for drained and undrained triaxial loading."
-            },
-            {
               "name": "WNTR",
               "url": "https://github.com/USEPA/WNTR",
               "description": "EPA Water Network Tool for Resilience for EPANET-compatible water distribution simulation under disaster scenarios."
@@ -2241,11 +2202,6 @@
               "name": "topologicpy",
               "url": "https://github.com/wassimj/topologicpy",
               "description": "Python library for non-manifold topology and spatial modeling of buildings and graphs."
-            },
-            {
-              "name": "concrete-masonry-formulas",
-              "url": "https://github.com/jimny2026a/concrete-masonry-formulas",
-              "description": "Open-sourced formulas and CSV data for concrete volume, bag yields, and brick/CMU counts (JS and Python, MIT); same math as the TrueToolCalc calculators."
             },
             {
               "name": "handcalcs",
@@ -2324,7 +2280,7 @@
             },
             {
               "name": "gmprocess",
-              "url": "https://github.com/usgs/groundmotion-processing",
+              "url": "https://code.usgs.gov/ghsc/esi/groundmotion-processing",
               "description": "Processing and review of ground-motion records."
             },
             {
@@ -2426,11 +2382,6 @@
               "name": "MapLibre GL JS",
               "url": "https://maplibre.org/",
               "description": "Open-source vector tile web maps."
-            },
-            {
-              "name": "jobsite-math",
-              "url": "https://github.com/johnski9000/jobsite-math",
-              "description": "US-unit TypeScript calculators for roofs, concrete, gravel, brick and drywall."
             }
           ]
         },
