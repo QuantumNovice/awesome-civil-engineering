@@ -361,6 +361,7 @@
 - [BuilderCharts](https://buildercharts.com) - US wood-framing calculators and span charts citing their 2024 IRC tables.
 - [RoofEstimateCalc](https://roofestimatecalc.com/) - 20 free US roofing geometry, pitch, snow load & BOM PDF calculators; no signup.
 - [SteelFlow Cutting Optimizer](https://ultratechai.net/steelflow/cutting-optimizer/) - Free browser cutting list optimizer for steel bars and profiles, with waste.
+- [WoodCutCalc](https://woodcutcalc.com/) - Free browser lumber & 4x8 sheet cut optimizer, IRC stair and wood sag tools.
 
 ### Structure Analysis
 

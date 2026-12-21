@@ -1514,6 +1514,11 @@
           "name": "SteelFlow Cutting Optimizer",
           "url": "https://ultratechai.net/steelflow/cutting-optimizer/",
           "description": "Free browser cutting list optimizer for steel bars and profiles, with waste."
+        },
+        {
+          "name": "WoodCutCalc",
+          "url": "https://woodcutcalc.com/",
+          "description": "Free browser lumber & 4x8 sheet cut optimizer, IRC stair and wood sag tools."
         }
       ],
       "sections": [
