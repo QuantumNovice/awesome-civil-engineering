@@ -1400,11 +1400,7 @@
               "url": "https://beamguru.com/beam/",
               "description": "Interactive beam analysis with reactions, axial, shear and moment diagrams."
             },
-            {
-              "name": "Calculadora Estructuras",
-              "url": "https://www.calculadoraestructuras.es/",
-              "description": "Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber."
-            },
+ 
             {
               "name": "EduBeam",
               "url": "https://run.edubeam.app/",
@@ -1506,16 +1502,6 @@
           "name": "TrueDraft CAD",
           "url": "https://www.truedraftcad.com/",
           "description": "Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export."
-        },
-        {
-          "name": "ArchLang",
-          "url": "https://archlang.uk/",
-          "description": "Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong."
-        },
-        {
-          "name": "DatumGuard",
-          "url": "https://github.com/tjwnsdhfz/datumguard",
-          "description": "Reopens generated DXF floor plans to check wall continuity and room areas."
         }
       ]
     },
