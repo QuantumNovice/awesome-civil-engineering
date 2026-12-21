@@ -1383,6 +1383,11 @@
               "name": "RodX Beam Calculator",
               "url": "https://rodxcalc.com/beam-calculator",
               "description": "Continuous beam analysis with hinges, reactions, shear, moment and deflection."
+            },
+            {
+              "name": "Caltuto",
+              "url": "https://caltuto.com/en/beam-calculator",
+              "description": "Beam, frame and truss analysis showing every hand-calculation step."
             }
           ]
         }

@@ -326,6 +326,7 @@
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
 - [EduBeam](https://run.edubeam.app/) - Open-source 2D beam, frame and truss analysis with moment, shear and deflection.
 - [RodX Beam Calculator](https://rodxcalc.com/beam-calculator) - Continuous beam analysis with hinges, reactions, shear, moment and deflection.
+- [Caltuto](https://caltuto.com/en/beam-calculator) - Beam, frame and truss analysis showing every hand-calculation step.
 
 </details>
 
