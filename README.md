@@ -3,38 +3,8 @@
 
 > Engineering discipline that deals with the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, buildings, dams, tunnels, pipelines, water supply, and sewerage systems.
 
-## Contents
-
-- [Reporting & Documentation](#reporting--documentation)
-- [Water Resources & Drainage](#water-resources--drainage)
-- [Structural Analysis & Design Software](#structural-analysis--design-software)
-- [Structural Simulation Software](#structural-simulation-software)
-- [Geotechnical Engineering](#geotechnical-engineering)
-- [Transportation Engineering](#transportation-engineering)
-  - [Pavement Design](#pavement-design)
-- [Environmental Engineering](#environmental-engineering)
-  - [Wastewater Treatment](#wastewater-treatment)
-- [BIM & Digital Twins](#bim--digital-twins)
-- [Reality Capture & Surveying](#reality-capture--surveying)
-- [Calculations](#calculations)
-- [Calculators](#calculators)
-  - [Structure Analysis](#structure-analysis)
-- [Drafting](#drafting)
-- [3D Modelling](#3d-modelling)
-- [GIS](#gis)
-- [Project Management](#project-management)
-- [Cost Estimating & Quantity Takeoff](#cost-estimating--quantity-takeoff)
-- [Spreadsheet](#spreadsheet)
-- [Machine Learning & AI](#machine-learning--ai)
-- [Programming Resources & Libraries](#programming-resources--libraries)
-  - [Python](#python)
-  - [JavaScript](#javascript)
-  - [Julia](#julia)
-  - [R](#r)
-  - [C# & .NET](#c--net)
-  - [Rust](#rust)
-
-## Reporting & Documentation
+<details>
+<summary><strong>Reporting</strong></summary>
 
 - [Microsoft Word](https://www.microsoft.com/microsoft-365/word) - Word processing and report production.
 - [LaTeX](https://www.latex-project.org/) - Typesetting system widely used for technical reports, standards, and academic papers.
@@ -47,8 +17,10 @@
 - [Typst](https://typst.app/docs/) - Open-source markup-based typesetting system for fast, reproducible technical reports with equations, references, and templates.
 - [File Manager Toolkit](https://filemanagertoolkit.com/) - Free browser tools for drawing sets: rename PDFs from the title block, drawing register to Excel, export PDF comments to Excel, RFI and submittal logs. Files stay on your computer.
 - [SteelFlow Weld Reports](https://ultratechai.net/steelflow/weld-reports/) - Free browser weld log, VT and NDT reports that flag missing data and bad dates.
+</details>
 
-## Water Resources & Drainage
+<details>
+<summary><strong>Water Resources</strong></summary>
 
 - [EPA SWMM](https://www.epa.gov/water-research/storm-water-management-model-swmm) - Urban drainage modeling software developed by the Environmental Protection Agency.
 - [HEC-RAS](https://www.hec.usace.army.mil/software/hec-ras/) - River hydraulic modeling software developed by the US Army Corps of Engineers.
@@ -83,8 +55,10 @@
 - [OpenFLUME](https://github.com/OpenFLUME/OpenFLUME) - Open-source pipe network solver for steady and transient hydraulics with pumps, valves, and tanks, usable in the browser or from Python.
 - [Fluid Network Studio](https://www.fluidnetworkstudio.com) - Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, and gas networks using air at a smaller size, with 41 public verification cases.
 - [HyGeoWorks](https://hygeoworks.com/en/) - Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 73/73 CC BY 4.0 public benchmarks (FHWA, ACADS, and EPA SWMM 5.2.4).
+</details>
 
-## Structural Analysis & Design Software
+<details>
+<summary><strong>Structural Analysis</strong></summary>
 
 - [SAP2000](https://www.csiamerica.com/products/sap2000) - General-purpose structural analysis and design by Computers and Structures, Inc.
 - [ETABS](https://www.csiamerica.com/products/etabs) - Building analysis and design by Computers and Structures, Inc.
@@ -121,8 +95,10 @@
 - [SeismoStruct](https://seismosoft.com/products/seismostruct/) - Nonlinear static and dynamic analysis of frames under seismic loading.
 - [PERFORM-3D](https://www.csiamerica.com/products/perform3d) - Nonlinear performance-based seismic analysis of structures.
 - [LARSA 4D](https://www.larsa4d.com/) - Bridge analysis and design with staged construction.
+</details>
 
-## Structural Simulation Software
+<details>
+<summary><strong>Structural Simulation Software</strong></summary>
 
 - [AgentFEM](https://github.com/haoming-luo/agentfem) - Open-source FEniCSx-based finite-element workflows for solid mechanics, thermoelasticity, and vibration, with Python models, command-line runs, and result verification.
 - [Ansys](https://www.ansys.com/) - Multiphysics simulation software.
@@ -138,8 +114,10 @@
 - [Engineering on Web FEA](https://engineeringonweb.com/fea/?lang=en) - Free browser-based finite element solver for 2D and 3D structural, thermal, fluid, and electromagnetic problems, with WebGPU acceleration and no installation.
 - [DIANA FEA](https://dianafea.com/) - Finite element analysis for concrete, masonry, soil, and dams.
 - [ATENA](https://www.cervenkaconsulting.com/products/atena/) - Nonlinear finite element analysis of reinforced concrete.
+</details>
 
-## Geotechnical Engineering
+<details>
+<summary><strong>Geotechnical Engineering</strong></summary>
 
 - [LPile](https://www.ensoftinc.com/products/lpile/) - Program for analyzing laterally loaded piles using p-y methods.
 - [PLAXIS](https://www.bentley.com/products/plaxis-2d/) - Geotechnical finite element analysis software.
@@ -172,8 +150,10 @@
 - [UnWedge](https://www.rocscience.com/software/unwedge) - Stability of wedges around underground excavations.
 - [RocSlope2](https://www.rocscience.com/software/rocslope2) - Planar and wedge stability analysis of rock slopes.
 - [JointLIB](https://jointlib.com/en/geotechnics/solver) - Browser-based geotechnical finite element analysis with staged models and calculation reports.
+</details>
 
-## Transportation Engineering
+<details>
+<summary><strong>Transportation Engineering</strong></summary>
 
 - [Synchro](https://www.trafficware.com/synchro-studio/) - Traffic signal timing and analysis software.
 - [PTV Vissim](https://www.ptvgroup.com/en/products/ptv-vissim) - Microscopic multimodal traffic simulation software.
@@ -200,14 +180,16 @@
 - [PTV Visum](https://www.ptvgroup.com/en/products/ptv-visum) - Macroscopic travel demand modeling and network analysis.
 - [Bentley OpenPaths](https://www.bentley.com/products/openpaths/) - Transportation planning and travel demand modeling, formerly Cube and Emme.
 - [A/B Street](https://a-b-street.github.io/docs/) - Interactive simulation for exploring urban transportation changes.
-
 ### Pavement Design
 
 - [AASHTOWare Pavement ME Design](https://me-design.com/) - Mechanistic-empirical design of flexible and rigid pavements.
 - [PaveXpress](https://www.pavexpress.com/) - Free web tool for AASHTO 93 flexible and rigid pavement design.
 - [HDM-4](https://www.hdmglobal.com/) - Highway development and management for road investment analysis.
 
-## Environmental Engineering
+</details>
+
+<details>
+<summary><strong>Environmental Engineering</strong></summary>
 
 - [StormCAD](https://www.bentley.com/software/openflows-stormcad/) - Design and analysis of stormwater conveyance systems.
 - [AQUATOX](https://www.epa.gov/hydrowq/aquatox) - EPA model for ecological effects of pollutants and other stressors on aquatic ecosystems.
@@ -224,14 +206,16 @@
 - [WASP](https://www.epa.gov/hydrowq/water-quality-analysis-simulation-program-wasp) - EPA water quality simulation for rivers, lakes, and estuaries.
 - [QUAL2K](https://qual2k.com/) - River and stream water quality model.
 - [CALPUFF](https://src.com/) - Lagrangian puff model for long-range air pollutant dispersion.
-
 ### Wastewater Treatment
 
 - [BioWin](https://envirosim.com/) - Wastewater treatment plant process simulation.
 - [GPS-X](https://www.hydromantis.com/) - Modeling and simulation of municipal and industrial wastewater plants.
 - [SUMO](https://dynamita.com/) - Wastewater process simulation with open model code.
 
-## BIM & Digital Twins
+</details>
+
+<details>
+<summary><strong>BIM</strong></summary>
 
 - [Bentley iTwin Platform](https://www.bentley.com/software/itwin-platform/) - Infrastructure digital twin platform for engineering data, visualization, analytics, and operations.
 - [Autodesk Forma](https://www.autodesk.com/products/forma/overview) - Cloud-based early-stage planning and design analysis for AEC.
@@ -280,8 +264,10 @@
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
 - [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection.
 - [Downloadlink Viewer](https://downloadlink.uk/bestand-openen) - Free browser viewer for IFC, Revit (RVT, approximate geometry), DWG, DXF, STEP and other building and CAD formats, with measuring, sections and component properties; without an account the file is read locally in the browser.
+</details>
 
-## Reality Capture & Surveying
+<details>
+<summary><strong>Reality Capture</strong></summary>
 
 - [Leica Cyclone 3DR](https://leica-geosystems.com/products/laser-scanners/software/leica-cyclone/leica-cyclone-3dr) - Point cloud processing, mesh creation, and deliverables for laser scanning.
 - [Leica Infinity](https://leica-geosystems.com/products/gnss-systems/software/leica-infinity) - Survey data processing software.
@@ -306,8 +292,10 @@
 - [Mini5Planner](https://www.anleggtech.no/en/mini5planner) - Photogrammetry flight planner for DJI Fly drones that exports WPML KMZ missions.
 - [SiteView360](https://www.anleggtech.no/en/siteview360) - Turns 360 camera or phone video of a site walk into a Street View-style tour on a map.
 - [CADground](https://github.com/flatlogic/cadground) - Open-source 3D agent harness for inspecting and measuring real-world scans and reconstructing editable CAD geometry.
+</details>
 
-## Calculations
+<details>
+<summary><strong>Calculations</strong></summary>
 
 - [SMath Studio](https://en.smath.com/view/SMathStudio/summary) - Free mathematical notebook program for engineering calculations.
 - [Mathcad](https://www.ptc.com/en/products/mathcad) - Engineering calculation worksheet software.
@@ -327,19 +315,23 @@
 - [Calcs.com](https://calcs.com/) - Cloud structural calculations for beams, columns, and connections, formerly ClearCalcs.
 - [CalcTree](https://www.calctree.com/) - Collaborative engineering calculation documents.
 - [CalcBasis](https://calcbasis.com) - Open-source engineering calculation engine and MCP server for AI agents, with unit checking and standards citations. Threaded fasteners, welds and piping are available; structural steel, pressure vessels and heat exchangers, and loads are marked in progress.
+</details>
 
-## Calculators
+<details>
+<summary><strong>Calculators</strong></summary>
 
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
-
 ### Structure Analysis
 
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
 - [EduBeam](https://run.edubeam.app/) - Open-source 2D beam, frame and truss analysis with moment, shear and deflection.
 - [RodX Beam Calculator](https://rodxcalc.com/beam-calculator) - Continuous beam analysis with hinges, reactions, shear, moment and deflection.
 
-## Drafting
+</details>
+
+<details>
+<summary><strong>Drafting</strong></summary>
 
 - [AutoCAD](https://www.autodesk.com/products/autocad/overview) - CAD software.
 - [MicroStation](https://www.bentley.com/software/microstation/) - CAD software for architecture, engineering, and construction.
@@ -358,8 +350,10 @@
 - [Horezmi](https://horezmi.com/) - Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers.
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export.
+</details>
 
-## 3D Modelling
+<details>
+<summary><strong>3D Modelling</strong></summary>
 
 - [Revit](https://www.autodesk.com/products/revit/overview) - BIM software.
 - [3ds Max](https://www.autodesk.com/products/3ds-max/overview) - 3D modeling, animation, and rendering software.
@@ -388,8 +382,10 @@
 - [V-Ray](https://www.chaos.com/vray) - Photorealistic rendering for 3ds Max, SketchUp, Rhino, and Revit.
 - [Chaos Vantage](https://www.chaos.com/vantage) - Real-time ray-traced exploration of large scenes.
 - [AutoCAD Plant 3D](https://www.autodesk.com/products/autocad-plant-3d/overview) - Plant design and piping layout.
+</details>
 
-## GIS
+<details>
+<summary><strong>GIS</strong></summary>
 
 - [ArcGIS](https://www.esri.com/en-us/arcgis/about-arcgis/overview) - GIS software by Esri.
 - [QGIS](https://qgis.org/) - Open-source GIS software.
@@ -417,8 +413,10 @@
 - [JOSM](https://josm.openstreetmap.de/) - Desktop editor for OpenStreetMap.
 - [GeoLibre](https://geolibre.app) - Open-source web mapping and geospatial analysis platform.
 - [AcadGIS](https://acadgis.com) - GIS data and mapping tools for CAD workflows.
+</details>
 
-## Project Management
+<details>
+<summary><strong>Project Management</strong></summary>
 
 - [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) - Open-source construction cost estimation and project management with BOQ, 4D/5D planning, CAD/BIM takeoff, and regional cost items.
 - [BidWright](https://github.com/braedonsaunders/bidwright) - Open-source construction estimating with AI intake, 2D/3D/PDF/BIM takeoff, pricing, and quotes.
@@ -446,8 +444,10 @@
 - [ProjectLibre](https://www.projectlibre.com/) - Open-source project scheduling compatible with Microsoft Project.
 - [GanttProject](https://www.ganttproject.biz/) - Free desktop Gantt chart scheduling.
 - [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded.
+</details>
 
-## Cost Estimating & Quantity Takeoff
+<details>
+<summary><strong>Cost Estimating</strong></summary>
 
 - [RIB CostX](https://www.rib-software.com/en/rib-costx) - 2D and BIM quantity takeoff and estimating.
 - [PlanSwift](https://www.planswift.com/) - Digital takeoff and estimating from plans.
@@ -456,8 +456,10 @@
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
+</details>
 
-## Spreadsheet
+<details>
+<summary><strong>Spreadsheet</strong></summary>
 
 - [Microsoft Excel](https://www.microsoft.com/microsoft-365/excel) - Spreadsheet software by Microsoft.
 - [Google Sheets](https://workspace.google.com/products/sheets/) - Online spreadsheet software by Google.
@@ -468,8 +470,10 @@
 - [Zoho Sheet](https://www.zoho.com/sheet/) - Online spreadsheet software.
 - [Quip Spreadsheets](https://quip.com/) - Collaborative spreadsheets inside Salesforce Quip.
 - [Gnumeric](https://www.gnumeric.org/) - Open-source spreadsheet focused on responsive handling of large workbooks and accurate numerical calculations.
+</details>
 
-## Machine Learning & AI
+<details>
+<summary><strong>Machine Learning</strong></summary>
 
 - [TensorFlow](https://www.tensorflow.org/) - Machine learning library developed by Google.
 - [PyTorch](https://pytorch.org/) - Machine learning library.
@@ -491,8 +495,10 @@
 - [Detectron2](https://github.com/facebookresearch/detectron2) - Object detection and segmentation library.
 - [MMDetection](https://github.com/open-mmlab/mmdetection) - Object detection toolbox and model zoo.
 - [AEC Pilot](https://www.aecpilot.com/) - Commercial add-in: local MCP server for LLM agents in Civil 3D, Revit and Robot.
+</details>
 
-## Programming Resources & Libraries
+<details>
+<summary><strong>Programming Resources</strong></summary>
 
 ### Python
 
@@ -579,7 +585,7 @@
 - [dataRetrieval](https://github.com/DOI-USGS/dataRetrieval) - Retrieve USGS and EPA hydrology and water quality data.
 - [airGR](https://cran.r-project.org/package=airGR) - Lumped rainfall-runoff hydrological models.
 
-### C# & .NET
+### C#
 
 - [Microsoft C# Documentation](https://learn.microsoft.com/en-us/dotnet/csharp/) - Official C# language documentation.
 - [NetTopologySuite](https://nettopologysuite.github.io/NetTopologySuite/) - Geometry and spatial operations for .NET.
@@ -603,6 +609,8 @@
 - [ifc_rs](https://github.com/MetabuildDev/ifc_rs) - Rust implementation of IFC types for reading, creating, and writing IFC building models.
 - [IFC-Lite](https://github.com/LTplus-AG/ifc-lite) - Open-source IFC toolkit with Rust parsing, geometry, and clash-detection crates, WebAssembly bindings, and WebGPU rendering.
 - [trussx](https://docs.rs/trussx) - Library for truss structure design and analysis.
+
+</details>
 
 ## Contributing
 

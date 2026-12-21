@@ -3,35 +3,24 @@
 
 > {{ catalog.description }}
 
-## Contents
-
 {% for section in catalog.sections %}
-- [{{ section.title }}](#{{ section.title | github_anchor }})
-{% for subsection in section.sections %}
-  - [{{ subsection.title }}](#{{ subsection.title | github_anchor }})
-{% endfor %}
-{% endfor %}
-{% for section in catalog.sections %}
+<details>
+<summary><strong>{{ section.title }}</strong></summary>
 
-## {{ section.title }}
-{% if section.items %}
-
-{% endif %}
-{% for item in section.items -%}
+{% for item in section.items %}
 - [{{ item.name }}]({{ item.url }}) - {{ item.description }}
 {% endfor %}
 {% for subsection in section.sections %}
-
 ### {{ subsection.title }}
-{% if subsection.items %}
 
-{% endif %}
-{% for item in subsection.items -%}
+{% for item in subsection.items %}
 - [{{ item.name }}]({{ item.url }}) - {{ item.description }}
 {% endfor %}
-{% endfor %}
-{% endfor %}
 
+{% endfor %}
+</details>
+
+{% endfor %}
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](contributing.md) first.

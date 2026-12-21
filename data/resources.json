@@ -3,7 +3,7 @@
   "description": "Engineering discipline that deals with the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, buildings, dams, tunnels, pipelines, water supply, and sewerage systems.",
   "sections": [
     {
-      "title": "Reporting & Documentation",
+      "title": "Reporting",
       "items": [
         {
           "name": "Microsoft Word",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "title": "Water Resources & Drainage",
+      "title": "Water Resources",
       "items": [
         {
           "name": "EPA SWMM",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "title": "Structural Analysis & Design Software",
+      "title": "Structural Analysis",
       "items": [
         {
           "name": "SAP2000",
@@ -902,7 +902,7 @@
       ]
     },
     {
-      "title": "BIM & Digital Twins",
+      "title": "BIM",
       "items": [
         {
           "name": "Bentley iTwin Platform",
@@ -1142,7 +1142,7 @@
       ]
     },
     {
-      "title": "Reality Capture & Surveying",
+      "title": "Reality Capture",
       "items": [
         {
           "name": "Leica Cyclone 3DR",
@@ -1369,7 +1369,6 @@
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
         }
-
       ],
       "sections": [
         {
@@ -1380,7 +1379,6 @@
               "url": "https://beamguru.com/beam/",
               "description": "Interactive beam analysis with reactions, axial, shear and moment diagrams."
             },
- 
             {
               "name": "EduBeam",
               "url": "https://run.edubeam.app/",
@@ -1548,7 +1546,6 @@
           "url": "https://www.rhino3d.com/inside/revit/1.0/",
           "description": "Rhino and Grasshopper inside Revit."
         },
-
         {
           "name": "Grasshopper",
           "url": "https://www.grasshopper3d.com/",
@@ -1897,7 +1894,7 @@
       ]
     },
     {
-      "title": "Cost Estimating & Quantity Takeoff",
+      "title": "Cost Estimating",
       "items": [
         {
           "name": "RIB CostX",
@@ -1987,7 +1984,7 @@
       ]
     },
     {
-      "title": "Machine Learning & AI",
+      "title": "Machine Learning",
       "items": [
         {
           "name": "TensorFlow",
@@ -2092,7 +2089,7 @@
       ]
     },
     {
-      "title": "Programming Resources & Libraries",
+      "title": "Programming Resources",
       "items": [],
       "sections": [
         {
@@ -2481,7 +2478,7 @@
           ]
         },
         {
-          "title": "C# & .NET",
+          "title": "C#",
           "items": [
             {
               "name": "Microsoft C# Documentation",
