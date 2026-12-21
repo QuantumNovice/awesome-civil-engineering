@@ -560,6 +560,7 @@
 - [Plotly.js](https://plotly.com/javascript/) - Interactive charts for calculations and engineering reports.
 - [geotiff.js](https://geotiffjs.github.io/geotiff.js/) - JavaScript library for reading GeoTIFF metadata and raster data in browsers and Node.js applications.
 - [MapLibre GL JS](https://maplibre.org/) - Open-source vector tile web maps.
+- [fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools) - TypeScript window code checks: IRC R310 egress opening, California Title 24 (2025) window limits by ZIP code, U-factor and design-pressure conversions.
 
 ### Julia
 

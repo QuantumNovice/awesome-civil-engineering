@@ -2374,6 +2374,11 @@
               "name": "MapLibre GL JS",
               "url": "https://maplibre.org/",
               "description": "Open-source vector tile web maps."
+            },
+            {
+              "name": "fenestration-code-tools",
+              "url": "https://github.com/aigoup/fenestration-code-tools",
+              "description": "TypeScript window code checks: IRC R310 egress opening, California Title 24 (2025) window limits by ZIP code, U-factor and design-pressure conversions."
             }
           ]
         },
