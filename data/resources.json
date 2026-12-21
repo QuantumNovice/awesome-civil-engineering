@@ -229,7 +229,6 @@
           "name": "HyGeoWorks",
           "url": "https://hygeoworks.com/en/",
           "description": "Browser and Windows hydraulic, stormwater, and geotechnical tools built in Rust/WASM, with EPA SWMM 5.2 .inp export and 73/73 CC BY 4.0 public benchmarks (FHWA, ACADS, and EPA SWMM 5.2.4)."
-
         }
       ]
     },
@@ -410,6 +409,11 @@
           "name": "LARSA 4D",
           "url": "https://www.larsa4d.com/",
           "description": "Bridge analysis and design with staged construction."
+        },
+        {
+          "name": "rebar-data",
+          "url": "https://rebarcount.com",
+          "description": "Reinforcement bar reference data for concrete design."
         }
       ]
     },
@@ -770,6 +774,11 @@
           "name": "Bentley OpenPaths",
           "url": "https://www.bentley.com/products/openpaths/",
           "description": "Transportation planning and travel demand modeling, formerly Cube and Emme."
+        },
+        {
+          "name": "A/B Street",
+          "url": "https://a-b-street.github.io/docs/",
+          "description": "Interactive simulation for exploring urban transportation changes."
         }
       ],
       "sections": [
@@ -1368,13 +1377,8 @@
       ]
     },
     {
-      "title": "Web Calculators",
+      "title": "Calculators",
       "items": [
-        {
-          "name": "CivilCalc India",
-          "url": "https://homeauraconstruction.github.io/civilcalc-india/",
-          "description": "Offline material takeoffs, bar bending schedules and bills of quantities in INR."
-        },
         {
           "name": "ComplyOnSite",
           "url": "https://complyonsite.com/tools",
@@ -1384,137 +1388,8 @@
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
-        },
-        {
-          "name": "UnitConv",
-          "url": "https://unitconv.online/",
-          "description": "Free engineering unit converter for length, area, pressure, energy and more."
-        },
-        {
-          "name": "Calculation Hub Concrete Volume Calculator",
-          "url": "https://calculation-hub.com/construction/concrete-volume",
-          "description": "Free concrete volume and waste estimates; not structural or mix-design advice."
-        },
-        {
-          "name": "Concrete Calculator Hub",
-          "url": "https://concreteestimatorhub.com/",
-          "description": "Concrete volume, bag count, slab, footing and material cost calculators."
-        },
-        {
-          "name": "RoofingCalculatorHQ",
-          "url": "https://roofingcalculatorhq.com",
-          "description": "Roof area, pitch, takeoff, snow/wind load and replacement cost calculators."
-        },
-        {
-          "name": "PitchCalc",
-          "url": "https://pitchcalc.com/?utm_source=github&utm_medium=github&utm_campaign=QuantumNovice_awesome-civil-engineering",
-          "description": "Free browser roof-math tools for pitch, area, rafters, and shingle bundles."
-        },
-        {
-          "name": "Room Meadow Deck Board Calculator",
-          "url": "https://roommeadow.com/deck-board-calculator",
-          "description": "Free rectangular deck board counts with stock lengths and pattern waste."
-        },
-        {
-          "name": "Roof Cost Data",
-          "url": "https://roofcostdata.com/roof-replacement-cost-calculator",
-          "description": "U.S. roof replacement cost estimator by size, material, tear-off and labor."
-        },
-        {
-          "name": "BuildRefs",
-          "url": "https://buildrefs.com",
-          "description": "Concrete, framing, NEC, Manual J and structural calculators citing their codes."
-        },
-        {
-          "name": "Concrete Network Calculator",
-          "url": "https://www.concretenetwork.com/concrete/howmuch/calculator.htm",
-          "description": "Concrete quantity calculator for slabs, footings, columns and premix bags."
-        },
-        {
-          "name": "Concrete Quantity",
-          "url": "https://concretequantity.com",
-          "description": "32 concrete calculators for slabs, footings, walls and stairs; metric/imperial."
-        },
-        {
-          "name": "Libre Calculator",
-          "url": "https://librecalculator.com/calculators/concrete/",
-          "description": "Concrete slab volume calculator with adjustable allowance and worked steps."
-        },
-        {
-          "name": "TrueToolCalc",
-          "url": "https://truetoolcalc.com/",
-          "description": "Concrete, masonry, flooring and roofing calculators with formulas and examples."
-        },
-        {
-          "name": "Hexvan Trade Calculators",
-          "url": "https://hexvan.com/tools",
-          "description": "Trade calculators for concrete, brick, tile, paint, voltage drop and BTU sizing."
-        },
-        {
-          "name": "Level Commercial Building Value & Trade Expenditure Calculator",
-          "url": "https://levelcfo.com/tools/building-revenue-calculator/",
-          "description": "US commercial building replacement value and 17-trade O&M/capex cost model."
-        },
-        {
-          "name": "YardCalc",
-          "url": "https://getyardcalc.com/",
-          "description": "Concrete, asphalt, gravel and sand quantity and cost calculators."
-        },
-        {
-          "name": "ProjectCalcs",
-          "url": "https://projectcalcs.com/",
-          "description": "Material quantity calculators for concrete, brick, rebar, flooring and roofing."
-        },
-        {
-          "name": "Modern CFO Cost Segregation Calculator",
-          "url": "https://freecostseg.com/calculator/",
-          "description": "Cost segregation calculator estimating accelerated depreciation tax savings."
-        },
-        {
-          "name": "Site Docs Pack Calculators",
-          "url": "https://sitedocs.bongshai.com/calculators/",
-          "description": "Concrete, footing, rebar, steel weight, stair and roof calculators, US/metric."
-        },
-        {
-          "name": "Construclytic",
-          "url": "https://construclytic.com/",
-          "description": "Free construction calculators with visible formulas; no sign-up."
-        },
-        {
-          "name": "Build Calculator",
-          "url": "https://www.buildcalculator.org/",
-          "description": "Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt."
-        },
-        {
-          "name": "cv.cm Concrete Calculator",
-          "url": "https://cv.cm/en/concrete/",
-          "description": "Slab, footing, wall, column, tube and stair volume with waste and bag counts."
-        },
-        {
-          "name": "ProofGrit CMT Calculators",
-          "url": "https://proofgrit.com/tools",
-          "description": "Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS."
-        },
-        {
-          "name": "Alsaba Cloud Rebar Weight Calculator",
-          "url": "https://alsaba.cloud/en/tools/rebar-weight",
-          "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
-        },
-        {
-          "name": "BuilderCharts",
-          "url": "https://buildercharts.com",
-          "description": "US wood-framing calculators and span charts citing their 2024 IRC tables."
-        },
-        {
-          "name": "RoofEstimateCalc",
-          "url": "https://roofestimatecalc.com/",
-          "description": "20 free US roofing geometry, pitch, snow load & BOM PDF calculators; no signup."
-        },
-        {
-          "name": "SteelFlow Cutting Optimizer",
-          "url": "https://ultratechai.net/steelflow/cutting-optimizer/",
-          "description": "Free browser cutting list optimizer for steel bars and profiles, with waste."
         }
+
       ],
       "sections": [
         {
@@ -1916,6 +1791,16 @@
           "name": "JOSM",
           "url": "https://josm.openstreetmap.de/",
           "description": "Desktop editor for OpenStreetMap."
+        },
+        {
+          "name": "GeoLibre",
+          "url": "https://geolibre.app",
+          "description": "Open-source web mapping and geospatial analysis platform."
+        },
+        {
+          "name": "AcadGIS",
+          "url": "https://acadgis.com",
+          "description": "GIS data and mapping tools for CAD workflows."
         }
       ]
     },
@@ -2425,6 +2310,71 @@
               "name": "timoshenko",
               "url": "https://github.com/Ayberkrk/timoshenko",
               "description": "Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows."
+            },
+            {
+              "name": "groundhog",
+              "url": "https://github.com/snakesonabrain/groundhog",
+              "description": "Geotechnical engineering calculations and data processing."
+            },
+            {
+              "name": "pygef",
+              "url": "https://cemsbv.github.io/pygef",
+              "description": "Reading and parsing CPT and borehole (GEF) data files."
+            },
+            {
+              "name": "geolysis",
+              "url": "https://docs.geolysis.io",
+              "description": "Soil analysis and foundation design toolkit."
+            },
+            {
+              "name": "ObsPy",
+              "url": "https://www.obspy.org",
+              "description": "Framework for processing seismological waveform data."
+            },
+            {
+              "name": "OpenQuake Engine",
+              "url": "https://www.globalquakemodel.org",
+              "description": "Engine for seismic hazard and risk calculation."
+            },
+            {
+              "name": "gmprocess",
+              "url": "https://github.com/usgs/groundmotion-processing",
+              "description": "Processing and review of ground-motion records."
+            },
+            {
+              "name": "eqsig",
+              "url": "https://eqsig.readthedocs.io",
+              "description": "Earthquake signal processing and response spectra."
+            },
+            {
+              "name": "AequilibraE",
+              "url": "https://www.aequilibrae.com",
+              "description": "Transportation modelling and traffic assignment."
+            },
+            {
+              "name": "QSDsan",
+              "url": "https://qsdsan.com",
+              "description": "Quantitative sustainable design for sanitation and resource recovery systems."
+            },
+            {
+              "name": "GemPy",
+              "url": "https://gempy.org",
+              "description": "3D structural geological modelling."
+            },
+            {
+              "name": "GSTools",
+              "url": "https://geostat-framework.org",
+              "description": "Geostatistical random field generation and kriging."
+            },
+            {
+              "name": "SciKit-GStat",
+              "url": "https://mmaelicke.github.io/scikit-gstat/",
+              "description": "Variogram estimation and geostatistical analysis."
+            },
+            {
+              "name": "PyGSLIB",
+              "url": "https://opengeostat.github.io/pygslib/",
+              "description": "Geostatistics and mineral resource estimation."
             }
           ]
         },
@@ -2535,6 +2485,11 @@
               "name": "Ferrite.jl",
               "url": "https://ferrite-fem.github.io/Ferrite.jl/stable/",
               "description": "General and performant Julia finite element toolbox for implementing custom engineering analyses."
+            },
+            {
+              "name": "TrussMe",
+              "url": "https://github.com/cmccomb/TrussMe",
+              "description": "Package for designing and analysing truss structures."
             }
           ]
         },
@@ -2685,6 +2640,11 @@
               "name": "IFC-Lite",
               "url": "https://github.com/LTplus-AG/ifc-lite",
               "description": "Open-source IFC toolkit with Rust parsing, geometry, and clash-detection crates, WebAssembly bindings, and WebGPU rendering."
+            },
+            {
+              "name": "trussx",
+              "url": "https://docs.rs/trussx",
+              "description": "Library for truss structure design and analysis."
             }
           ]
         }

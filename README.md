@@ -121,6 +121,7 @@
 - [SeismoStruct](https://seismosoft.com/products/seismostruct/) - Nonlinear static and dynamic analysis of frames under seismic loading.
 - [PERFORM-3D](https://www.csiamerica.com/products/perform3d) - Nonlinear performance-based seismic analysis of structures.
 - [LARSA 4D](https://www.larsa4d.com/) - Bridge analysis and design with staged construction.
+- [rebar-data](https://rebarcount.com) - Reinforcement bar reference data for concrete design.
 
 ## Structural Simulation Software
 
@@ -199,6 +200,7 @@
 - [12d Model](https://www.12d.com/) - Civil and surveying software for road design, drainage, earthworks, and terrain modeling.
 - [PTV Visum](https://www.ptvgroup.com/en/products/ptv-visum) - Macroscopic travel demand modeling and network analysis.
 - [Bentley OpenPaths](https://www.bentley.com/products/openpaths/) - Transportation planning and travel demand modeling, formerly Cube and Emme.
+- [A/B Street](https://a-b-street.github.io/docs/) - Interactive simulation for exploring urban transportation changes.
 
 ### Pavement Design
 
@@ -449,6 +451,8 @@
 - [QField](https://qfield.org/) - Mobile field data collection for QGIS projects.
 - [ArcGIS Field Maps](https://www.esri.com/en-us/arcgis/products/arcgis-field-maps/overview) - Mobile mapping and field data collection.
 - [JOSM](https://josm.openstreetmap.de/) - Desktop editor for OpenStreetMap.
+- [GeoLibre](https://geolibre.app) - Open-source web mapping and geospatial analysis platform.
+- [AcadGIS](https://acadgis.com) - GIS data and mapping tools for CAD workflows.
 
 ## Project Management
 
@@ -562,6 +566,19 @@
 - [Gmsh](https://gmsh.info/) - Finite element mesh generator with a Python API.
 - [Landlab](https://landlab.csdms.io/) - Earth-surface process and landscape modeling.
 - [timoshenko](https://github.com/Ayberkrk/timoshenko) - Structural engineering library for 2D and 3D frame and truss analysis, operational modal analysis (FDD and SSI), and structural health monitoring workflows.
+- [groundhog](https://github.com/snakesonabrain/groundhog) - Geotechnical engineering calculations and data processing.
+- [pygef](https://cemsbv.github.io/pygef) - Reading and parsing CPT and borehole (GEF) data files.
+- [geolysis](https://docs.geolysis.io) - Soil analysis and foundation design toolkit.
+- [ObsPy](https://www.obspy.org) - Framework for processing seismological waveform data.
+- [OpenQuake Engine](https://www.globalquakemodel.org) - Engine for seismic hazard and risk calculation.
+- [gmprocess](https://github.com/usgs/groundmotion-processing) - Processing and review of ground-motion records.
+- [eqsig](https://eqsig.readthedocs.io) - Earthquake signal processing and response spectra.
+- [AequilibraE](https://www.aequilibrae.com) - Transportation modelling and traffic assignment.
+- [QSDsan](https://qsdsan.com) - Quantitative sustainable design for sanitation and resource recovery systems.
+- [GemPy](https://gempy.org) - 3D structural geological modelling.
+- [GSTools](https://geostat-framework.org) - Geostatistical random field generation and kriging.
+- [SciKit-GStat](https://mmaelicke.github.io/scikit-gstat/) - Variogram estimation and geostatistical analysis.
+- [PyGSLIB](https://opengeostat.github.io/pygslib/) - Geostatistics and mineral resource estimation.
 
 ### JavaScript
 
@@ -588,6 +605,7 @@
 - [JuMP](https://jump.dev/JuMP.jl/stable/) - Mathematical optimization for operations research, network design, and planning problems.
 - [DifferentialEquations.jl](https://docs.sciml.ai/DiffEqDocs/stable/) - Numerical solvers for differential equations and simulation models.
 - [Ferrite.jl](https://ferrite-fem.github.io/Ferrite.jl/stable/) - General and performant Julia finite element toolbox for implementing custom engineering analyses.
+- [TrussMe](https://github.com/cmccomb/TrussMe) - Package for designing and analysing truss structures.
 
 ### R
 
@@ -624,6 +642,7 @@
 - [geoarrow-rs](https://geoarrow.org/geoarrow-rs/) - Rust implementation of GeoArrow for efficient geospatial vector storage, interchange, and spatial processing.
 - [ifc_rs](https://github.com/MetabuildDev/ifc_rs) - Rust implementation of IFC types for reading, creating, and writing IFC building models.
 - [IFC-Lite](https://github.com/LTplus-AG/ifc-lite) - Open-source IFC toolkit with Rust parsing, geometry, and clash-detection crates, WebAssembly bindings, and WebGPU rendering.
+- [trussx](https://docs.rs/trussx) - Library for truss structure design and analysis.
 
 ## Contributing
 
