@@ -54,6 +54,11 @@
           "name": "File Manager Toolkit",
           "url": "https://filemanagertoolkit.com/",
           "description": "Free browser tools for drawing sets: rename PDFs from the title block, drawing register to Excel, export PDF comments to Excel, RFI and submittal logs. Files stay on your computer."
+        },
+        {
+          "name": "SteelFlow Weld Reports",
+          "url": "https://ultratechai.net/steelflow/weld-reports/",
+          "description": "Free browser weld log, VT and NDT reports that flag missing data and bad dates."
         }
       ]
     },
@@ -1504,6 +1509,11 @@
           "name": "RoofEstimateCalc",
           "url": "https://roofestimatecalc.com/",
           "description": "20 free US roofing geometry, pitch, snow load & BOM PDF calculators; no signup."
+        },
+        {
+          "name": "SteelFlow Cutting Optimizer",
+          "url": "https://ultratechai.net/steelflow/cutting-optimizer/",
+          "description": "Free browser cutting list optimizer for steel bars and profiles, with waste."
         }
       ],
       "sections": [

@@ -46,6 +46,7 @@
 - [Trimble Connect](https://www.trimble.com/en/products/trimble-connect) - Common data environment for BIM and construction collaboration.
 - [Typst](https://typst.app/docs/) - Open-source markup-based typesetting system for fast, reproducible technical reports with equations, references, and templates.
 - [File Manager Toolkit](https://filemanagertoolkit.com/) - Free browser tools for drawing sets: rename PDFs from the title block, drawing register to Excel, export PDF comments to Excel, RFI and submittal logs. Files stay on your computer.
+- [SteelFlow Weld Reports](https://ultratechai.net/steelflow/weld-reports/) - Free browser weld log, VT and NDT reports that flag missing data and bad dates.
 
 ## Water Resources & Drainage
 
@@ -359,6 +360,7 @@
 - [Alsaba Cloud Rebar Weight Calculator](https://alsaba.cloud/en/tools/rebar-weight) - Rebar weight per meter for 8-32 mm bars and total weight by count and length.
 - [BuilderCharts](https://buildercharts.com) - US wood-framing calculators and span charts citing their 2024 IRC tables.
 - [RoofEstimateCalc](https://roofestimatecalc.com/) - 20 free US roofing geometry, pitch, snow load & BOM PDF calculators; no signup.
+- [SteelFlow Cutting Optimizer](https://ultratechai.net/steelflow/cutting-optimizer/) - Free browser cutting list optimizer for steel bars and profiles, with waste.
 
 ### Structure Analysis
 
