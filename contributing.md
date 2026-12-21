@@ -26,6 +26,12 @@ Reddit acknowledgements do not contain duplicate accounts.
 Keep entries relevant to civil engineering practice, use the resource's canonical
 HTTPS URL when one is available, and avoid promotional language.
 
+## Notice for Contributors
+- AI-assisted and AI-generated contributions are accepted, but must be clearly disclosed.
+- Submissions must be substantive, relevant to civil engineering practice, and valuable to the community. No low-effort AI content or basic calculators/tools widely available online.
+- All commits must be attributed to human contributors.
+- Non-compliant contributions may be rejected or removed.
+
 ## Project contributors
 
 ### GitHub repository contributors
