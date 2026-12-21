@@ -121,7 +121,6 @@
 - [SeismoStruct](https://seismosoft.com/products/seismostruct/) - Nonlinear static and dynamic analysis of frames under seismic loading.
 - [PERFORM-3D](https://www.csiamerica.com/products/perform3d) - Nonlinear performance-based seismic analysis of structures.
 - [LARSA 4D](https://www.larsa4d.com/) - Bridge analysis and design with staged construction.
-- [rebar-data](https://rebarcount.com) - Reinforcement bar reference data for concrete design.
 
 ## Structural Simulation Software
 
@@ -279,7 +278,6 @@
 - [Oracle Aconex](https://www.oracle.com/construction-engineering/aconex/) - Common data environment for document control on large projects.
 - [Dynamo](https://dynamobim.org/) - Visual programming for Revit and Civil 3D.
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
-- [Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course) - Open-source course in structural BIM modelling with FreeCAD and Bonsai, with an automatic checker that grades IFC models.
 - [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection.
 - [Downloadlink Viewer](https://downloadlink.uk/bestand-openen) - Free browser viewer for IFC, Revit (RVT, approximate geometry), DWG, DXF, STEP and other building and CAD formats, with measuring, sections and component properties; without an account the file is read locally in the browser.
 
@@ -325,8 +323,6 @@
 - [Julia](https://julialang.org/) - High-level programming language for numerical and scientific computing.
 - [TEDDS](https://www.tekla.com/products/tekla-tedds) - Productivity tool for repetitive structural calculations.
 - [SymPy](https://docs.sympy.org/latest/index.html) - Open-source Python library for symbolic algebra, equation solving, calculus, matrices, and engineering mathematics.
-- [Construction Takeoff Practice Plans](https://github.com/krflol/takeoff-field-tools-practice-plans) - Five free synthetic construction plan sets with answer schedules and a facilitator guide for practicing counts, lengths, areas, and volumes.
-- [Construction Charts](https://github.com/klm-labs/construction-charts) - CC BY 4.0 CSV and PDF tables: stair rise and run, roof pitch, board feet, concrete bags, crown angles.
 - [Jupyter](https://jupyter.org/) - Interactive notebooks combining code, equations, and results.
 - [Calcs.com](https://calcs.com/) - Cloud structural calculations for beams, columns, and connections, formerly ClearCalcs.
 - [CalcTree](https://www.calctree.com/) - Collaborative engineering calculation documents.
@@ -340,7 +336,6 @@
 ### Structure Analysis
 
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
-- [Calculadora Estructuras](https://www.calculadoraestructuras.es/) - Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber.
 - [EduBeam](https://run.edubeam.app/) - Open-source 2D beam, frame and truss analysis with moment, shear and deflection.
 - [RodX Beam Calculator](https://rodxcalc.com/beam-calculator) - Continuous beam analysis with hinges, reactions, shear, moment and deflection.
 
@@ -363,8 +358,6 @@
 - [Horezmi](https://horezmi.com/) - Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers.
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export.
-- [ArchLang](https://archlang.uk/) - Open-source (MIT) text language for floor plans: a plain-text .arch file, written by hand or by an AI assistant, compiles to a dimensioned plan in SVG, DXF or PDF, with a validator that reports what is wrong.
-- [DatumGuard](https://github.com/tjwnsdhfz/datumguard) - Reopens generated DXF floor plans to check wall continuity and room areas.
 
 ## 3D Modelling
 
@@ -380,9 +373,7 @@
 - [FreeCAD](https://www.freecad.org/) - Open-source parametric 3D modeler for drafting, modeling, and engineering workflows.
 - [Inventor](https://www.autodesk.com/products/inventor/overview) - 3D CAD software providing professional mechanical design, documentation, and product simulation tools.
 - [Rhino.Inside.Revit](https://www.rhino3d.com/inside/revit/1.0/) - Rhino and Grasshopper inside Revit.
-- [Fint-Revit](https://github.com/QuantumNovice/fint-revit) - Desktop utility that detects installed Revit versions and manages their add-ins.
 - [Grasshopper](https://www.grasshopper3d.com/) - Visual programming environment for Rhino.
-- [Grasshopper Site Ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker) - Compare housing massing and site coverage in Grasshopper for Rhino 8 on Windows.
 - [OpenSCAD](https://openscad.org/about.html) - Open-source script-based solid 3D CAD modeler for precise, reproducible, and parameterized geometry.
 - [Allplan](https://www.allplan.com/) - BIM software for architecture, structural engineering, precast, and bridge design.
 - [Vectorworks Architect](https://www.vectorworks.net/en-US/architect) - BIM and CAD software for architectural design, documentation, and visualization.
@@ -465,7 +456,6 @@
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
-- [U.S. Residential Material Takeoff 2026 Dataset](https://github.com/WooodHead/us-residential-concrete-gravel-lumber-framing-2026-dataset) - MIT-licensed concrete, gravel, and framing CSV/JSON dataset with Python CLI.
 
 ## Spreadsheet
 
@@ -519,7 +509,6 @@
 - [PySAL](https://pysal.org/) - Spatial analysis and geostatistics.
 - [PyNite](https://pynite.readthedocs.io/en/stable/) - Python finite element library for beams, frames, plates, load combinations, stability, and P-Delta analysis.
 - [GeoEq](https://github.com/geoeq/geoeq) - Onshore geotechnical workflow: soil classification, lab testing, SPT/CPT interpretation, foundation design, soil dynamics, and liquefaction analysis.
-- [ModifiedCamClay](https://github.com/QuantumNovice/ModifiedCamClay) - Modified Cam Clay constitutive model for drained and undrained triaxial loading.
 - [WNTR](https://github.com/USEPA/WNTR) - EPA Water Network Tool for Resilience for EPANET-compatible water distribution simulation under disaster scenarios.
 - [PySWMM](https://www.pyswmm.org/) - Python interface to EPA SWMM for reading, controlling, and modifying stormwater simulations at runtime.
 - [anaStruct](https://github.com/anastruct/anaStruct) - 2D frame and truss structural analysis in Python.
@@ -528,7 +517,6 @@
 - [OpenPile](https://github.com/TchilDill/openpile) - Python package for laterally and axially loaded pile calculations.
 - [COMPAS](https://compas.dev/) - Open-source Python framework for computational research in architecture, engineering, fabrication, and construction.
 - [topologicpy](https://github.com/wassimj/topologicpy) - Python library for non-manifold topology and spatial modeling of buildings and graphs.
-- [concrete-masonry-formulas](https://github.com/jimny2026a/concrete-masonry-formulas) - Open-sourced formulas and CSV data for concrete volume, bag yields, and brick/CMU counts (JS and Python, MIT); same math as the TrueToolCalc calculators.
 - [handcalcs](https://github.com/connorferster/handcalcs) - Render Python calculations as hand-calculation style LaTeX.
 - [forallpeople](https://github.com/connorferster/forallpeople) - SI units for engineering calculations.
 - [ezdxf](https://github.com/mozman/ezdxf) - Read and write DXF drawings.
@@ -544,7 +532,7 @@
 - [geolysis](https://docs.geolysis.io) - Soil analysis and foundation design toolkit.
 - [ObsPy](https://www.obspy.org) - Framework for processing seismological waveform data.
 - [OpenQuake Engine](https://www.globalquakemodel.org) - Engine for seismic hazard and risk calculation.
-- [gmprocess](https://github.com/usgs/groundmotion-processing) - Processing and review of ground-motion records.
+- [gmprocess](https://code.usgs.gov/ghsc/esi/groundmotion-processing) - Processing and review of ground-motion records.
 - [eqsig](https://eqsig.readthedocs.io) - Earthquake signal processing and response spectra.
 - [AequilibraE](https://www.aequilibrae.com) - Transportation modelling and traffic assignment.
 - [QSDsan](https://qsdsan.com) - Quantitative sustainable design for sanitation and resource recovery systems.
@@ -567,7 +555,6 @@
 - [Plotly.js](https://plotly.com/javascript/) - Interactive charts for calculations and engineering reports.
 - [geotiff.js](https://geotiffjs.github.io/geotiff.js/) - JavaScript library for reading GeoTIFF metadata and raster data in browsers and Node.js applications.
 - [MapLibre GL JS](https://maplibre.org/) - Open-source vector tile web maps.
-- [jobsite-math](https://github.com/johnski9000/jobsite-math) - US-unit TypeScript calculators for roofs, concrete, gravel, brick and drywall.
 
 ### Julia
 
