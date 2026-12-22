@@ -17,6 +17,7 @@
 - [Typst](https://typst.app/docs/) - Open-source markup-based typesetting system for fast, reproducible technical reports with equations, references, and templates.
 - [File Manager Toolkit](https://filemanagertoolkit.com/) - Free browser tools for drawing sets: rename PDFs from the title block, drawing register to Excel, export PDF comments to Excel, RFI and submittal logs. Files stay on your computer.
 - [SteelFlow Weld Reports](https://ultratechai.net/steelflow/weld-reports/) - Free browser weld log, VT and NDT reports that flag missing data and bad dates.
+- [SpecBookLog](https://specbooklog.com/) - Browser-local CSI MasterFormat spec book PDF to submittal log parser with page read-back and addendum diff. Text-based PDFs only, no upload; free division preview and $69 one-time licence.
 </details>
 
 <details>
