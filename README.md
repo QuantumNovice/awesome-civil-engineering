@@ -349,6 +349,7 @@
 - [Horezmi](https://horezmi.com/) - Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers.
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export.
+- [Xiaoer Omia](https://xiaoeromia.com/autocad-viewer) - Local Mac/Win viewer for 2D DWG/DXF (layers, vector PDF with searchable supported CAD text) and read-only STEP (2-point measure). Free standard view; 5 free files (7 pro formats), $19.90 once, no subscription/trial.
 </details>
 
 <details>
