@@ -1383,6 +1383,11 @@
               "name": "RodX Beam Calculator",
               "url": "https://rodxcalc.com/beam-calculator",
               "description": "Continuous beam analysis with hinges, reactions, shear, moment and deflection."
+            },
+            {
+              "name": "Engineering Calculator Toolbox",
+              "url": "https://engcalculator.work/",
+              "description": "Free browser-based section property, beam, stress and slenderness calculators with a 3,664-row GB/T steel section database (CSV export)."
             }
           ]
         }
