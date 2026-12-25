@@ -95,6 +95,7 @@
 - [SeismoStruct](https://seismosoft.com/products/seismostruct/) - Nonlinear static and dynamic analysis of frames under seismic loading.
 - [PERFORM-3D](https://www.csiamerica.com/products/perform3d) - Nonlinear performance-based seismic analysis of structures.
 - [LARSA 4D](https://www.larsa4d.com/) - Bridge analysis and design with staged construction.
+- [TensorNode](https://tensornodehq.com/) - Browser-based finite element analysis and structural design modules to AS, AISC/ACI, CSA and Eurocode standards.
 </details>
 
 <details>
