@@ -341,6 +341,7 @@
 - [OpenBuildings Designer](https://www.bentley.com/software/openbuildings-designer/) - BIM software for building design and documentation.
 - [QCAD](https://www.qcad.org/en/) - Open-source 2D CAD application for technical drawings, plans, details, schematics, and DXF/DWG workflows.
 - [Cicada](https://hexenwerkzeug.com/tools/cicada) - Free browser-based 2D CAD that opens DWG and DXF files and saves DXF and SVG, with no install or upload.
+- [CadToPage Viewer](https://cadtopage.com/cad-viewer/) - Free browser viewer for 2D DXF drawings, with partial DWG support; the file is not uploaded, and a fully drawn sheet can be saved as a raster PDF.
 - [LibreCAD](https://librecad.org/) - Open-source 2D CAD.
 - [DraftSight](https://www.draftsight.com/) - 2D and 3D CAD compatible with DWG.
 - [ZWCAD](https://www.zwsoft.com/product/zwcad) - DWG-compatible CAD software.

@@ -1437,6 +1437,11 @@
           "description": "Free browser-based 2D CAD that opens DWG and DXF files and saves DXF and SVG, with no install or upload."
         },
         {
+          "name": "CadToPage Viewer",
+          "url": "https://cadtopage.com/cad-viewer/",
+          "description": "Free browser viewer for 2D DXF drawings, with partial DWG support; the file is not uploaded, and a fully drawn sheet can be saved as a raster PDF."
+        },
+        {
           "name": "LibreCAD",
           "url": "https://librecad.org/",
           "description": "Open-source 2D CAD."
