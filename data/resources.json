@@ -409,6 +409,11 @@
           "name": "LARSA 4D",
           "url": "https://www.larsa4d.com/",
           "description": "Bridge analysis and design with staged construction."
+        },
+        {
+          "name": "TensorNode",
+          "url": "https://tensornodehq.com/",
+          "description": "Browser-based finite element analysis and structural design modules to AS, AISC/ACI, CSA and Eurocode standards."
         }
       ]
     },
