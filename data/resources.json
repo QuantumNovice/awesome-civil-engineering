@@ -1363,6 +1363,11 @@
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
+        },
+        {
+          "name": "Cable Pull Calculator",
+          "url": "https://www.fiberopticlinks.com/tools/cable-pull-calculator/",
+          "description": "Estimates how far an inspection robot can drag its cable through a pipe, culvert or tunnel, with bends, slope and water flow; open-source core, no signup."
         }
       ],
       "sections": [

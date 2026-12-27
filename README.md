@@ -321,6 +321,7 @@
 
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
+- [Cable Pull Calculator](https://www.fiberopticlinks.com/tools/cable-pull-calculator/) - Estimates how far an inspection robot can drag its cable through a pipe, culvert or tunnel, with bends, slope and water flow; open-source core, no signup.
 ### Structure Analysis
 
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
