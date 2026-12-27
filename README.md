@@ -545,6 +545,7 @@
 - [GSTools](https://geostat-framework.org) - Geostatistical random field generation and kriging.
 - [SciKit-GStat](https://mmaelicke.github.io/scikit-gstat/) - Variogram estimation and geostatistical analysis.
 - [PyGSLIB](https://opengeostat.github.io/pygslib/) - Geostatistics and mineral resource estimation.
+- [lightest-bridge](https://github.com/Kursat6155/lightest-bridge) - Truss layout optimization that finds a minimum-weight design and checks it with a certificate of optimality; includes a teaching game.
 
 ### JavaScript
 
