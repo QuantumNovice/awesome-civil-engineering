@@ -2309,6 +2309,11 @@
               "name": "PyGSLIB",
               "url": "https://opengeostat.github.io/pygslib/",
               "description": "Geostatistics and mineral resource estimation."
+            },
+            {
+              "name": "lightest-bridge",
+              "url": "https://github.com/Kursat6155/lightest-bridge",
+              "description": "Truss layout optimization that finds a minimum-weight design and checks it with a certificate of optimality; includes a teaching game."
             }
           ]
         },
