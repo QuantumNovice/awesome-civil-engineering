@@ -1885,6 +1885,11 @@
           "name": "Vynoriq XER Viewer",
           "url": "https://vynoriq.com/tools/xer-viewer/",
           "description": "Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded."
+        },
+        {
+          "name": "Schedule Viewer",
+          "url": "https://schedules.bukharilabs.com/",
+          "description": "Browser viewer for Microsoft Project .mpp and Primavera P6 .xer schedules with Gantt, search and version compare; files are not uploaded. Free, with a paid Excel and PDF export."
         }
       ]
     },
