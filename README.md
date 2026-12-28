@@ -264,6 +264,7 @@
 - [BIMvision](https://bimvision.eu/) - Free IFC model viewer.
 - [ReviX](https://scorpion30.github.io/revix-for-revit/) - Free Revit add-in (2024-2027) with sheets manager, distributed export, and AI Connection.
 - [Downloadlink Viewer](https://downloadlink.uk/bestand-openen) - Free browser viewer for IFC, Revit (RVT, approximate geometry), DWG, DXF, STEP and other building and CAD formats, with measuring, sections and component properties; without an account the file is read locally in the browser.
+- [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) - Open-source CAD-BIM editor that reads and writes IFC, for Windows, macOS and Linux.
 </details>
 
 <details>
