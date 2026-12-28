@@ -443,6 +443,7 @@
 - [ProjectLibre](https://www.projectlibre.com/) - Open-source project scheduling compatible with Microsoft Project.
 - [GanttProject](https://www.ganttproject.biz/) - Free desktop Gantt chart scheduling.
 - [Vynoriq XER Viewer](https://vynoriq.com/tools/xer-viewer/) - Free, open-source browser viewer for Primavera P6 .xer schedules with Gantt, critical path and update compare; files are not uploaded.
+- [MPPView](https://mppview.com/) - Browser viewer for Microsoft Project .mpp and Primavera .xer; free to view.
 </details>
 
 <details>
