@@ -349,6 +349,7 @@
 - [Horezmi](https://horezmi.com/) - Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers.
 - [LinceCAD](https://www.lincecad.com/en/) - Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively.
 - [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-based 2D/3D floor plan CAD with DXF import/export, true-scale vector PDF blueprints, material takeoffs, and 3D OBJ/STL export.
+- [signage-spec-kit](https://github.com/haloforgesigns-coder/signage-spec-kit) - Open-source MIT architectural signage sizing calculator (Python & JS) and parametric 2D/3D DXF/CAD generator for commercial facade and lobby signage.
 </details>
 
 <details>
