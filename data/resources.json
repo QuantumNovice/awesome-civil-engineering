@@ -1363,6 +1363,11 @@
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
+        },
+        {
+          "name": "Concrete Quantity",
+          "url": "https://concretequantity.com",
+          "description": "57 free concrete calculators for slabs, footings, walls, columns and stairs, with formulas and worked examples; no signup."
         }
       ],
       "sections": [
