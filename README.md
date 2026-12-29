@@ -321,7 +321,7 @@
 
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
-- [Concrete Quantity](https://concretequantity.com) - 57 free concrete calculators for slabs, footings, walls, columns and stairs, with formulas and worked examples; no signup.
+- [Concrete Quantity](https://concretequantity.com) - 77 free concrete calculators for slabs, footings, walls, columns and stairs, with formulas and worked examples; no signup.
 ### Structure Analysis
 
 - [BeamGuru Beam Calculator](https://beamguru.com/beam/) - Interactive beam analysis with reactions, axial, shear and moment diagrams.
