@@ -320,6 +320,7 @@
 <summary><strong>Calculators</strong></summary>
 
 - [ComplyOnSite](https://complyonsite.com/tools) - Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup.
+- [ConcretePourCalc](https://concretepourcalc.com/) - Free concrete quantity calculators returning cubic yards, bag counts and ready-mix cost; no signup.
 - [PolyCalc](https://www.polycalc.online/beam-calculator) - Free beam, truss and Mohr's circle calculators with diagrams; no signup.
 ### Structure Analysis
 
