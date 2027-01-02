@@ -1360,7 +1360,7 @@
           "description": "Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup."
         },
         {
-          "name": "PolyCalc",
+          "name": "Pool Volume Calculator", "url": "https://poolvolumecalculator.site/", "description": "Free swimming pool water-volume calculator by shape and shallow/deep depth, giving gallons, litres and cubic metres for construction, fill and equipment sizing." }, { "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
           "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
         }
