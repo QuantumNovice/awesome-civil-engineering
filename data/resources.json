@@ -1922,6 +1922,11 @@
           "description": "Construction cost database for estimating."
         },
         {
+          "name": "Markup Calculator",
+          "url": "https://markupcalculator.store/",
+          "description": "Free markup and margin calculator for pricing construction work from cost."
+        },
+        {
           "name": "Vynoriq PlanMark",
           "url": "https://vynoriq.com/tools/planmark/",
           "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
