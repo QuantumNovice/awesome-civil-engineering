@@ -1362,7 +1362,7 @@
         {
           "name": "PolyCalc",
           "url": "https://www.polycalc.online/beam-calculator",
-          "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup."
+          "description": "Free beam, truss and Mohr's circle calculators with diagrams; no signup." }, { "name": "PSI to Bar Pressure Converter", "url": "https://psitobar.online/", "description": "Free browser calculator converting PSI and bar in both directions with NIST SP 811 constants, gauge/absolute/differential modes, and kPa/MPa equivalents for water, hydraulic and pneumatic systems."
         }
       ],
       "sections": [
